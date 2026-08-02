@@ -1,0 +1,1001 @@
+﻿Order ID,Order Date,Customer ID,Customer Name,Age,Gender,City,State,Product,Category,Quantity,Unit Price,Discount (%),Sales,Cost,Profit,Payment Method,Salesperson
+ORD0001,27/05/2025,CUST155,Priya,62,Male,Chennai,Tamil Nadu,Laptop,Electronics,3,378.13,15,964.23,813.17,151.06,Cash,Kiran
+ORD0002,28/02/2025,CUST261,Ishaan,64,Male,Bengaluru,Karnataka,Headphones,Electronics,3,135.94,5,387.43,224.99,162.44,UPI,Mohan
+ORD0003,16/07/2025,CUST039,Meera,24,Female,Bengaluru,Karnataka,Notebook,Stationery,4,575.24,15,1955.82,1101.9,853.92,Net Banking,Sunita
+ORD0004,27/03/2025,CUST095,Varun,63,Female,Pune,Maharashtra,Chair,Furniture,7,1235.38,10,7782.89,5482.21,2300.68,UPI,Ramesh
+ORD0005,06/07/2025,CUST140,Aarav,44,Female,Delhi,Delhi,Chair,Furniture,8,1260.95,0,10087.6,8001.78,2085.82,Debit Card,Kiran
+ORD0006,11/05/2025,CUST133,Diya,65,Female,Mumbai,Maharashtra,Desk,Furniture,7,331.75,0,2322.25,1792.9,529.35,Cash,Kiran
+ORD0007,27/05/2025,CUST250,Nikhil,60,Female,Delhi,Delhi,Phone,Electronics,8,655.11,15,4454.75,2918.97,1535.78,Cash,Sunita
+ORD0008,11/02/2025,CUST194,Priya,57,Male,Pune,Maharashtra,Pen,Stationery,1,93.65,15,79.6,52.85,26.75,Credit Card,Ramesh
+ORD0009,01/08/2025,CUST200,Kavya,41,Female,Pune,Maharashtra,Pen,Stationery,7,1399.54,0,9796.78,6626.67,3170.11,UPI,Ramesh
+ORD0010,11/10/2025,CUST149,Karan,48,Male,Pune,Maharashtra,Backpack,Accessories,8,1221.89,10,8797.61,7053.83,1743.78,Credit Card,Ramesh
+ORD0011,08/10/2025,CUST279,Meera,30,Male,Bengaluru,Karnataka,Backpack,Accessories,4,1155.91,10,4161.28,3200.91,960.37,Net Banking,Anil
+ORD0012,19/09/2025,CUST010,Kavya,30,Male,Chennai,Tamil Nadu,Pen,Stationery,1,165,20,132,91.92,40.08,Cash,Anil
+ORD0013,19/07/2025,CUST039,Aarav,59,Female,Chennai,Tamil Nadu,Laptop,Electronics,2,499.46,10,899.03,708.16,190.87,Debit Card,Sunita
+ORD0014,16/06/2025,CUST001,Diya,30,Male,Chennai,Tamil Nadu,Desk,Furniture,2,903.92,5,1717.45,1347.84,369.61,Credit Card,Sunita
+ORD0015,22/04/2025,CUST020,Vivaan,56,Female,Mumbai,Maharashtra,Phone,Electronics,2,442.38,10,796.28,605.64,190.64,Net Banking,Anil
+ORD0016,15/07/2025,CUST118,Rohan,50,Male,Hyderabad,Telangana,Phone,Electronics,6,831.28,10,4488.91,2880.91,1608,Credit Card,Kiran
+ORD0017,13/12/2025,CUST134,Pooja,54,Female,Hyderabad,Telangana,Backpack,Accessories,6,1073.84,5,6120.89,3875.67,2245.22,Cash,Mohan
+ORD0018,10/03/2025,CUST216,Karan,60,Female,Pune,Maharashtra,Laptop,Electronics,2,129.77,5,246.56,143.28,103.28,Cash,Sunita
+ORD0019,18/06/2025,CUST095,Vivaan,41,Female,Delhi,Delhi,Backpack,Accessories,6,1271.61,10,6866.69,4595.15,2271.54,Credit Card,Sunita
+ORD0020,23/04/2025,CUST278,Nikhil,61,Male,Pune,Maharashtra,Laptop,Electronics,2,313.43,10,564.17,462.1,102.07,Net Banking,Sunita
+ORD0021,19/02/2025,CUST064,Ishaan,28,Male,Mumbai,Maharashtra,Desk,Furniture,2,694.71,0,1389.42,1025.15,364.27,Credit Card,Deepa
+ORD0022,11/02/2025,CUST059,Kavya,27,Male,Hyderabad,Telangana,Phone,Electronics,1,373.97,20,299.18,213.46,85.72,UPI,Kiran
+ORD0023,12/06/2025,CUST264,Pooja,54,Male,Bengaluru,Karnataka,Pen,Stationery,6,1497.04,15,7634.9,4315.6,3319.3,Cash,Kiran
+ORD0024,20/05/2025,CUST175,Anaya,37,Female,Delhi,Delhi,Backpack,Accessories,1,1473.77,0,1473.77,1154.69,319.08,Net Banking,Mohan
+ORD0025,30/11/2025,CUST237,Riya,52,Male,Hyderabad,Telangana,Desk,Furniture,4,86.96,10,313.06,198.23,114.83,Credit Card,Deepa
+ORD0026,14/08/2025,CUST225,Aarav,49,Male,Chennai,Tamil Nadu,Desk,Furniture,5,178.66,5,848.63,533.1,315.53,UPI,Sunita
+ORD0027,13/06/2025,CUST130,Priya,43,Female,Hyderabad,Telangana,Backpack,Accessories,7,920.46,15,5476.74,4319.17,1157.57,Net Banking,Kiran
+ORD0028,06/07/2025,CUST235,Meera,22,Female,Pune,Maharashtra,Headphones,Electronics,2,338.1,15,574.77,427.65,147.12,UPI,Anil
+ORD0029,28/05/2025,CUST285,Ishaan,56,Female,Pune,Maharashtra,Desk,Furniture,2,1350.16,15,2295.27,1490.94,804.33,UPI,Mohan
+ORD0030,04/04/2025,CUST206,Rahul,35,Male,Mumbai,Maharashtra,Laptop,Electronics,3,1033.9,10,2791.53,1859.32,932.21,Net Banking,Ramesh
+ORD0031,01/12/2025,CUST206,Arjun,33,Male,Bengaluru,Karnataka,Laptop,Electronics,2,404.55,10,728.19,608.92,119.27,UPI,Deepa
+ORD0032,12/08/2025,CUST230,Meera,57,Male,Bengaluru,Karnataka,Desk,Furniture,6,290.7,0,1744.2,1212.39,531.81,Debit Card,Sunita
+ORD0033,04/09/2025,CUST288,Priya,24,Female,Bengaluru,Karnataka,Phone,Electronics,5,920.64,0,4603.2,3110.99,1492.21,Net Banking,Anil
+ORD0034,30/06/2025,CUST049,Ishaan,28,Male,Hyderabad,Telangana,Chair,Furniture,5,1448.07,0,7240.35,5488.73,1751.62,Net Banking,Anil
+ORD0035,12/06/2025,CUST206,Vivaan,20,Male,Mumbai,Maharashtra,Headphones,Electronics,1,756.47,20,605.18,447.02,158.16,Debit Card,Sunita
+ORD0036,06/03/2025,CUST222,Varun,29,Male,Delhi,Delhi,Notebook,Stationery,7,356.42,20,1995.95,1631.25,364.7,Net Banking,Kiran
+ORD0037,12/05/2025,CUST037,Arjun,41,Female,Bengaluru,Karnataka,Phone,Electronics,5,1087.09,0,5435.45,3739.34,1696.11,Cash,Mohan
+ORD0038,27/12/2025,CUST130,Kavya,51,Male,Hyderabad,Telangana,Phone,Electronics,2,500.76,15,851.29,471.43,379.86,Net Banking,Kiran
+ORD0039,21/11/2025,CUST065,Nikhil,26,Female,Hyderabad,Telangana,Chair,Furniture,2,362.5,5,688.75,494.25,194.5,Credit Card,Deepa
+ORD0040,11/01/2025,CUST248,Sneha,26,Female,Chennai,Tamil Nadu,Phone,Electronics,5,1108.44,15,4710.87,3828.46,882.41,Debit Card,Deepa
+ORD0041,19/03/2025,CUST153,Arjun,36,Male,Chennai,Tamil Nadu,Laptop,Electronics,7,1263.33,0,8843.31,7156.18,1687.13,Net Banking,Deepa
+ORD0042,10/04/2025,CUST194,Ishaan,27,Male,Pune,Maharashtra,Desk,Furniture,6,105.61,5,601.98,472.51,129.47,UPI,Deepa
+ORD0043,30/09/2025,CUST181,Neha,61,Male,Bengaluru,Karnataka,Phone,Electronics,1,793.63,15,674.59,564.12,110.47,Cash,Ramesh
+ORD0044,06/04/2025,CUST207,Aisha,45,Female,Mumbai,Maharashtra,Pen,Stationery,1,1377.23,10,1239.51,1006.94,232.57,Net Banking,Kiran
+ORD0045,03/12/2025,CUST294,Pooja,51,Male,Pune,Maharashtra,Headphones,Electronics,7,32.13,5,213.66,168.89,44.77,UPI,Mohan
+ORD0046,18/09/2025,CUST083,Rahul,49,Male,Pune,Maharashtra,Pen,Stationery,3,637.23,0,1911.69,1196.65,715.04,UPI,Anil
+ORD0047,17/07/2025,CUST274,Meera,56,Female,Hyderabad,Telangana,Laptop,Electronics,3,1275.82,20,3061.97,2026.71,1035.26,Cash,Mohan
+ORD0048,18/04/2025,CUST211,Vivaan,28,Male,Delhi,Delhi,Notebook,Stationery,6,83.74,15,427.07,248.16,178.91,UPI,Ramesh
+ORD0049,25/10/2025,CUST235,Aarav,45,Female,Hyderabad,Telangana,Laptop,Electronics,6,445.18,5,2537.53,2021.11,516.42,Cash,Kiran
+ORD0050,22/01/2025,CUST211,Sneha,60,Female,Bengaluru,Karnataka,Desk,Furniture,3,373.31,15,951.94,741.21,210.73,Net Banking,Anil
+ORD0051,12/05/2025,CUST199,Meera,18,Female,Mumbai,Maharashtra,Notebook,Stationery,7,479.97,0,3359.79,2461.7,898.09,Net Banking,Ramesh
+ORD0052,21/12/2025,CUST220,Aditya,35,Male,Pune,Maharashtra,Phone,Electronics,6,1459.61,0,8757.66,5926.17,2831.49,UPI,Ramesh
+ORD0053,22/06/2025,CUST164,Meera,24,Female,Mumbai,Maharashtra,Backpack,Accessories,5,1494.23,0,7471.15,5733.99,1737.16,Net Banking,Deepa
+ORD0054,18/06/2025,CUST300,Diya,42,Male,Chennai,Tamil Nadu,Chair,Furniture,7,633.26,15,3767.9,2979.69,788.21,Net Banking,Anil
+ORD0055,24/09/2025,CUST077,Diya,39,Female,Hyderabad,Telangana,Desk,Furniture,8,235.56,5,1790.26,1063.55,726.71,UPI,Deepa
+ORD0056,18/05/2025,CUST007,Riya,49,Male,Mumbai,Maharashtra,Desk,Furniture,5,694.72,0,3473.6,2734.24,739.36,UPI,Mohan
+ORD0057,04/07/2025,CUST190,Arjun,33,Male,Chennai,Tamil Nadu,Pen,Stationery,8,817.14,10,5883.41,4412.4,1471.01,Debit Card,Kiran
+ORD0058,17/10/2025,CUST270,Nikhil,37,Female,Pune,Maharashtra,Pen,Stationery,5,1276.07,5,6061.33,4426.48,1634.85,UPI,Ramesh
+ORD0059,23/08/2025,CUST186,Karan,43,Male,Chennai,Tamil Nadu,Notebook,Stationery,6,1102.48,20,5291.9,4335.16,956.74,UPI,Sunita
+ORD0060,29/04/2025,CUST182,Anaya,28,Female,Pune,Maharashtra,Pen,Stationery,7,1131.72,10,7129.84,4271.95,2857.89,UPI,Mohan
+ORD0061,27/12/2025,CUST139,Rahul,41,Female,Mumbai,Maharashtra,Pen,Stationery,7,131.19,15,780.58,449.15,331.43,Cash,Sunita
+ORD0062,30/09/2025,CUST153,Riya,63,Male,Mumbai,Maharashtra,Laptop,Electronics,4,808.35,20,2586.72,2016.56,570.16,Net Banking,Sunita
+ORD0063,21/09/2025,CUST153,Priya,59,Male,Hyderabad,Telangana,Laptop,Electronics,1,1171.22,20,936.98,698.17,238.81,Debit Card,Kiran
+ORD0064,14/04/2025,CUST064,Arjun,50,Male,Mumbai,Maharashtra,Chair,Furniture,2,494.49,0,988.98,827.66,161.32,Credit Card,Deepa
+ORD0065,04/03/2025,CUST170,Sneha,41,Male,Hyderabad,Telangana,Pen,Stationery,8,1247.03,20,7980.99,4710.39,3270.6,UPI,Anil
+ORD0066,04/08/2025,CUST211,Pooja,57,Female,Pune,Maharashtra,Notebook,Stationery,8,285.78,0,2286.24,1533.57,752.67,Net Banking,Mohan
+ORD0067,15/10/2025,CUST125,Neha,20,Female,Chennai,Tamil Nadu,Headphones,Electronics,4,421.38,0,1685.52,1427.81,257.71,Debit Card,Anil
+ORD0068,13/05/2025,CUST158,Aditya,36,Female,Delhi,Delhi,Pen,Stationery,5,720.55,0,3602.75,2367.89,1234.86,UPI,Ramesh
+ORD0069,14/09/2025,CUST088,Ishaan,25,Male,Chennai,Tamil Nadu,Backpack,Accessories,2,945.35,0,1890.7,1158.56,732.14,UPI,Mohan
+ORD0070,09/01/2025,CUST046,Nikhil,31,Male,Bengaluru,Karnataka,Notebook,Stationery,8,549.37,10,3955.46,3332.09,623.37,Cash,Mohan
+ORD0071,06/11/2025,CUST252,Arjun,53,Female,Mumbai,Maharashtra,Phone,Electronics,3,1043.11,0,3129.33,2219.27,910.06,Cash,Deepa
+ORD0072,29/10/2025,CUST246,Sneha,50,Female,Hyderabad,Telangana,Laptop,Electronics,5,942.96,15,4007.58,2297.02,1710.56,Net Banking,Ramesh
+ORD0073,08/11/2025,CUST108,Rahul,59,Male,Hyderabad,Telangana,Pen,Stationery,4,1446.07,0,5784.28,3913.03,1871.25,Cash,Anil
+ORD0074,30/07/2025,CUST277,Neha,62,Female,Delhi,Delhi,Pen,Stationery,6,1428.28,10,7712.71,6403.04,1309.67,Credit Card,Ramesh
+ORD0075,20/10/2025,CUST210,Rohan,27,Female,Hyderabad,Telangana,Backpack,Accessories,7,166.26,0,1163.82,692.69,471.13,Net Banking,Deepa
+ORD0076,04/09/2025,CUST206,Rohan,29,Female,Bengaluru,Karnataka,Laptop,Electronics,2,346.63,10,623.93,411.48,212.45,Net Banking,Ramesh
+ORD0077,13/09/2025,CUST034,Rahul,52,Male,Delhi,Delhi,Phone,Electronics,1,741.4,10,667.26,552.95,114.31,Cash,Kiran
+ORD0078,08/03/2025,CUST020,Diya,55,Female,Hyderabad,Telangana,Phone,Electronics,6,1016.23,10,5487.64,3742.5,1745.14,Debit Card,Sunita
+ORD0079,11/03/2025,CUST018,Vivaan,35,Female,Pune,Maharashtra,Desk,Furniture,2,626.33,20,1002.13,769.2,232.93,UPI,Mohan
+ORD0080,11/01/2025,CUST022,Riya,58,Male,Delhi,Delhi,Pen,Stationery,1,1440.87,15,1224.74,952.11,272.63,Cash,Mohan
+ORD0081,11/12/2025,CUST238,Aarav,39,Male,Chennai,Tamil Nadu,Chair,Furniture,8,1435.78,5,10911.93,8300.89,2611.04,UPI,Deepa
+ORD0082,23/05/2025,CUST072,Riya,47,Male,Delhi,Delhi,Desk,Furniture,4,469.11,5,1782.62,1031.87,750.75,Net Banking,Sunita
+ORD0083,05/05/2025,CUST119,Sneha,37,Male,Delhi,Delhi,Pen,Stationery,2,568.85,10,1023.93,688.23,335.7,Net Banking,Ramesh
+ORD0084,24/01/2025,CUST196,Karan,22,Male,Hyderabad,Telangana,Chair,Furniture,4,1471.49,10,5297.36,4418.04,879.32,Cash,Ramesh
+ORD0085,28/05/2025,CUST171,Kavya,51,Female,Bengaluru,Karnataka,Backpack,Accessories,4,303.16,0,1212.64,749.95,462.69,UPI,Sunita
+ORD0086,26/05/2025,CUST255,Ishaan,36,Male,Mumbai,Maharashtra,Desk,Furniture,1,915.4,5,869.63,510.3,359.33,Cash,Deepa
+ORD0087,25/01/2025,CUST198,Anaya,19,Male,Mumbai,Maharashtra,Headphones,Electronics,5,841.18,15,3575.01,2226.92,1348.09,Debit Card,Kiran
+ORD0088,02/05/2025,CUST285,Rohan,64,Male,Mumbai,Maharashtra,Phone,Electronics,8,1006.71,0,8053.68,6109.83,1943.85,Credit Card,Ramesh
+ORD0089,15/07/2025,CUST024,Aisha,55,Male,Chennai,Tamil Nadu,Headphones,Electronics,6,1446.15,15,7375.37,4279.4,3095.97,Net Banking,Anil
+ORD0090,06/12/2025,CUST039,Rahul,63,Female,Mumbai,Maharashtra,Phone,Electronics,4,112.13,0,448.52,367.59,80.93,Net Banking,Anil
+ORD0091,25/02/2025,CUST280,Rahul,32,Male,Bengaluru,Karnataka,Laptop,Electronics,4,553.68,20,1771.78,1322.03,449.75,UPI,Ramesh
+ORD0092,19/07/2025,CUST146,Varun,22,Female,Pune,Maharashtra,Laptop,Electronics,1,747.98,0,747.98,552.11,195.87,Debit Card,Anil
+ORD0093,29/09/2025,CUST233,Pooja,23,Male,Bengaluru,Karnataka,Notebook,Stationery,7,1381.19,0,9668.33,5966,3702.33,Cash,Anil
+ORD0094,02/01/2025,CUST242,Diya,30,Female,Mumbai,Maharashtra,Notebook,Stationery,8,509.94,15,3467.59,2629.78,837.81,Cash,Ramesh
+ORD0095,23/05/2025,CUST145,Nikhil,37,Male,Delhi,Delhi,Pen,Stationery,5,316.87,5,1505.13,1062.81,442.32,Cash,Sunita
+ORD0096,12/06/2025,CUST062,Varun,19,Male,Delhi,Delhi,Notebook,Stationery,4,1305.99,20,4179.17,3329.42,849.75,Net Banking,Ramesh
+ORD0097,12/03/2025,CUST187,Rahul,21,Male,Delhi,Delhi,Laptop,Electronics,1,722.1,20,577.68,469.47,108.21,Credit Card,Sunita
+ORD0098,19/03/2025,CUST172,Kavya,43,Male,Mumbai,Maharashtra,Desk,Furniture,5,986.14,0,4930.7,3993.17,937.53,Net Banking,Sunita
+ORD0099,27/02/2025,CUST223,Aditya,45,Male,Mumbai,Maharashtra,Notebook,Stationery,5,1135.7,0,5678.5,4651.08,1027.42,Net Banking,Sunita
+ORD0100,02/07/2025,CUST062,Varun,57,Female,Hyderabad,Telangana,Headphones,Electronics,3,1091.39,0,3274.17,2392.98,881.19,Debit Card,Sunita
+ORD0101,27/04/2025,CUST161,Priya,41,Male,Hyderabad,Telangana,Desk,Furniture,5,18.55,10,83.48,66.22,17.26,Cash,Ramesh
+ORD0102,31/03/2025,CUST071,Vivaan,57,Male,Bengaluru,Karnataka,Desk,Furniture,7,1439.65,10,9069.8,7673.14,1396.66,Credit Card,Kiran
+ORD0103,19/02/2025,CUST047,Varun,52,Female,Mumbai,Maharashtra,Backpack,Accessories,6,1157.51,20,5556.05,4283.87,1272.18,Cash,Sunita
+ORD0104,26/05/2025,CUST107,Arjun,49,Female,Delhi,Delhi,Backpack,Accessories,5,1475.12,20,5900.48,3463.21,2437.27,UPI,Ramesh
+ORD0105,01/05/2025,CUST154,Nikhil,22,Male,Chennai,Tamil Nadu,Desk,Furniture,7,226.31,15,1346.54,765.37,581.17,Net Banking,Mohan
+ORD0106,06/11/2025,CUST143,Karan,59,Male,Bengaluru,Karnataka,Chair,Furniture,1,1396.07,5,1326.27,767.71,558.56,UPI,Sunita
+ORD0107,28/08/2025,CUST232,Nikhil,55,Female,Mumbai,Maharashtra,Desk,Furniture,2,500.18,0,1000.36,724.88,275.48,Net Banking,Ramesh
+ORD0108,23/12/2025,CUST021,Anaya,32,Male,Mumbai,Maharashtra,Notebook,Stationery,5,290.23,5,1378.59,959.4,419.19,UPI,Deepa
+ORD0109,24/03/2025,CUST103,Vivaan,43,Male,Mumbai,Maharashtra,Notebook,Stationery,7,620.02,10,3906.13,3283.71,622.42,UPI,Sunita
+ORD0110,14/12/2025,CUST110,Ishaan,28,Female,Delhi,Delhi,Pen,Stationery,4,1290.47,10,4645.69,3670.29,975.4,Cash,Sunita
+ORD0111,26/09/2025,CUST156,Ishaan,20,Male,Pune,Maharashtra,Chair,Furniture,7,1358.2,5,9032.03,7064.74,1967.29,Credit Card,Ramesh
+ORD0112,25/09/2025,CUST106,Priya,64,Male,Bengaluru,Karnataka,Phone,Electronics,4,1228.46,0,4913.84,3007.19,1906.65,Credit Card,Deepa
+ORD0113,07/10/2025,CUST237,Diya,56,Male,Hyderabad,Telangana,Laptop,Electronics,4,1044.76,0,4179.04,3083.89,1095.15,Credit Card,Mohan
+ORD0114,26/04/2025,CUST086,Riya,49,Male,Chennai,Tamil Nadu,Desk,Furniture,1,1312.14,5,1246.53,804.14,442.39,UPI,Mohan
+ORD0115,17/11/2025,CUST090,Aarav,30,Male,Delhi,Delhi,Chair,Furniture,2,559.81,15,951.68,590.23,361.45,UPI,Ramesh
+ORD0116,31/12/2025,CUST195,Nikhil,51,Male,Pune,Maharashtra,Laptop,Electronics,7,1235.34,10,7782.64,5416.51,2366.13,Net Banking,Sunita
+ORD0117,11/11/2025,CUST102,Aarav,61,Male,Chennai,Tamil Nadu,Desk,Furniture,3,1355.7,20,3253.68,2571.34,682.34,Net Banking,Sunita
+ORD0118,14/07/2025,CUST040,Ishaan,27,Female,Bengaluru,Karnataka,Chair,Furniture,3,1332.12,10,3596.72,2872.64,724.08,Cash,Mohan
+ORD0119,02/03/2025,CUST110,Aisha,24,Male,Chennai,Tamil Nadu,Headphones,Electronics,8,529.81,15,3602.71,2265.11,1337.6,UPI,Ramesh
+ORD0120,04/12/2025,CUST297,Sneha,49,Female,Pune,Maharashtra,Phone,Electronics,1,61.25,0,61.25,36.37,24.88,Credit Card,Kiran
+ORD0121,24/05/2025,CUST022,Karan,31,Female,Chennai,Tamil Nadu,Chair,Furniture,3,716.72,15,1827.64,1057.7,769.94,Net Banking,Mohan
+ORD0122,07/03/2025,CUST165,Meera,49,Female,Hyderabad,Telangana,Phone,Electronics,6,900.4,0,5402.4,4222.98,1179.42,Credit Card,Sunita
+ORD0123,28/05/2025,CUST034,Karan,24,Male,Mumbai,Maharashtra,Headphones,Electronics,8,34.23,10,246.46,167.89,78.57,Credit Card,Mohan
+ORD0124,25/09/2025,CUST276,Priya,50,Female,Pune,Maharashtra,Notebook,Stationery,3,1380.52,10,3727.4,2745.98,981.42,UPI,Anil
+ORD0125,12/05/2025,CUST134,Vivaan,39,Male,Mumbai,Maharashtra,Desk,Furniture,4,302.6,20,968.32,664.24,304.08,Cash,Deepa
+ORD0126,26/08/2025,CUST007,Kavya,59,Male,Hyderabad,Telangana,Notebook,Stationery,6,477.93,5,2724.2,2214.45,509.75,UPI,Sunita
+ORD0127,28/01/2025,CUST147,Diya,54,Female,Bengaluru,Karnataka,Chair,Furniture,4,987.71,15,3358.21,2649.79,708.42,Cash,Sunita
+ORD0128,11/05/2025,CUST207,Varun,60,Male,Pune,Maharashtra,Chair,Furniture,1,488.06,15,414.85,251.92,162.93,Debit Card,Mohan
+ORD0129,30/08/2025,CUST152,Aditya,59,Male,Delhi,Delhi,Chair,Furniture,7,264.96,10,1669.25,1094.99,574.26,Debit Card,Mohan
+ORD0130,07/12/2025,CUST170,Kavya,36,Female,Bengaluru,Karnataka,Phone,Electronics,7,42.48,15,252.76,185.22,67.54,Cash,Kiran
+ORD0131,04/09/2025,CUST226,Rahul,63,Male,Bengaluru,Karnataka,Desk,Furniture,2,685.71,0,1371.42,1112.55,258.87,Credit Card,Anil
+ORD0132,22/08/2025,CUST293,Pooja,60,Male,Mumbai,Maharashtra,Headphones,Electronics,8,754.94,0,6039.52,5033.16,1006.36,Cash,Kiran
+ORD0133,27/04/2025,CUST183,Diya,31,Female,Bengaluru,Karnataka,Desk,Furniture,5,982.6,15,4176.05,2342.7,1833.35,Net Banking,Sunita
+ORD0134,14/10/2025,CUST280,Ishaan,51,Female,Bengaluru,Karnataka,Backpack,Accessories,1,489.04,20,391.23,268.24,122.99,UPI,Deepa
+ORD0135,24/04/2025,CUST012,Vivaan,50,Female,Delhi,Delhi,Laptop,Electronics,6,292.98,15,1494.2,869.21,624.99,Credit Card,Mohan
+ORD0136,11/03/2025,CUST149,Aarav,53,Male,Pune,Maharashtra,Laptop,Electronics,8,508.8,15,3459.84,2676.11,783.73,Cash,Ramesh
+ORD0137,11/06/2025,CUST272,Aditya,46,Female,Chennai,Tamil Nadu,Chair,Furniture,4,920.8,0,3683.2,2261.12,1422.08,Cash,Mohan
+ORD0138,30/10/2025,CUST074,Vivaan,27,Female,Delhi,Delhi,Headphones,Electronics,2,1289.07,0,2578.14,1896.71,681.43,Cash,Anil
+ORD0139,16/02/2025,CUST149,Nikhil,56,Female,Pune,Maharashtra,Phone,Electronics,3,400.86,10,1082.32,680.49,401.83,UPI,Kiran
+ORD0140,25/03/2025,CUST106,Neha,19,Male,Bengaluru,Karnataka,Chair,Furniture,8,1382.2,10,9951.84,7386.55,2565.29,Credit Card,Ramesh
+ORD0141,27/03/2025,CUST103,Karan,40,Male,Hyderabad,Telangana,Backpack,Accessories,3,995.88,0,2987.64,1725.98,1261.66,Net Banking,Ramesh
+ORD0142,16/04/2025,CUST021,Sneha,43,Male,Delhi,Delhi,Notebook,Stationery,8,907.35,0,7258.8,4410.45,2848.35,UPI,Sunita
+ORD0143,05/04/2025,CUST217,Diya,57,Female,Hyderabad,Telangana,Pen,Stationery,2,882.4,5,1676.56,1027.17,649.39,UPI,Sunita
+ORD0144,15/02/2025,CUST113,Neha,39,Female,Delhi,Delhi,Notebook,Stationery,8,16.91,5,128.52,82.26,46.26,Credit Card,Ramesh
+ORD0145,19/02/2025,CUST275,Rahul,29,Female,Hyderabad,Telangana,Phone,Electronics,1,174.25,5,165.54,105.79,59.75,Cash,Sunita
+ORD0146,28/03/2025,CUST122,Aarav,33,Male,Hyderabad,Telangana,Laptop,Electronics,7,892.1,10,5620.23,3578.51,2041.72,UPI,Ramesh
+ORD0147,25/02/2025,CUST156,Priya,40,Female,Chennai,Tamil Nadu,Laptop,Electronics,5,1016.31,0,5081.55,3660.89,1420.66,Net Banking,Anil
+ORD0148,26/04/2025,CUST014,Meera,51,Male,Delhi,Delhi,Chair,Furniture,6,504.61,10,2724.89,1593.41,1131.48,Net Banking,Sunita
+ORD0149,27/10/2025,CUST265,Nikhil,18,Female,Pune,Maharashtra,Headphones,Electronics,8,944.75,20,6046.4,5044.42,1001.98,UPI,Deepa
+ORD0150,01/01/2025,CUST047,Anaya,19,Male,Bengaluru,Karnataka,Desk,Furniture,6,581.26,0,3487.56,2605,882.56,Debit Card,Ramesh
+ORD0151,22/11/2025,CUST011,Riya,33,Female,Bengaluru,Karnataka,Phone,Electronics,4,1457.6,5,5538.88,3781.6,1757.28,Debit Card,Sunita
+ORD0152,24/01/2025,CUST112,Anaya,40,Female,Bengaluru,Karnataka,Chair,Furniture,4,393.49,20,1259.17,699.92,559.25,Debit Card,Deepa
+ORD0153,11/11/2025,CUST230,Riya,37,Male,Delhi,Delhi,Chair,Furniture,4,625.76,15,2127.58,1439.27,688.31,Cash,Mohan
+ORD0154,01/12/2025,CUST223,Neha,26,Female,Mumbai,Maharashtra,Chair,Furniture,8,1028.63,10,7406.14,4641.98,2764.16,Cash,Ramesh
+ORD0155,19/03/2025,CUST018,Vivaan,39,Male,Pune,Maharashtra,Phone,Electronics,8,97.34,10,700.85,519.54,181.31,UPI,Ramesh
+ORD0156,10/07/2025,CUST030,Rohan,63,Male,Hyderabad,Telangana,Phone,Electronics,4,759.47,15,2582.2,1639.6,942.6,Net Banking,Sunita
+ORD0157,20/12/2025,CUST061,Aarav,18,Female,Chennai,Tamil Nadu,Notebook,Stationery,1,759.05,5,721.1,491.06,230.04,Net Banking,Kiran
+ORD0158,02/03/2025,CUST152,Vivaan,44,Female,Mumbai,Maharashtra,Laptop,Electronics,8,380.71,10,2741.11,1679.2,1061.91,UPI,Sunita
+ORD0159,06/01/2025,CUST033,Varun,61,Female,Delhi,Delhi,Desk,Furniture,3,1291.21,0,3873.63,2253.34,1620.29,Credit Card,Anil
+ORD0160,16/04/2025,CUST064,Rahul,32,Female,Delhi,Delhi,Phone,Electronics,6,353.07,0,2118.42,1216.05,902.37,Debit Card,Kiran
+ORD0161,25/04/2025,CUST029,Aditya,18,Male,Delhi,Delhi,Notebook,Stationery,7,805.3,0,5637.1,4753,884.1,Debit Card,Kiran
+ORD0162,31/03/2025,CUST236,Diya,51,Female,Chennai,Tamil Nadu,Laptop,Electronics,1,1357.13,15,1153.56,786.08,367.48,Debit Card,Kiran
+ORD0163,16/05/2025,CUST117,Nikhil,31,Female,Delhi,Delhi,Phone,Electronics,2,843.16,20,1349.06,952.63,396.43,Cash,Mohan
+ORD0164,28/10/2025,CUST179,Ishaan,44,Male,Hyderabad,Telangana,Headphones,Electronics,4,1410.96,15,4797.26,3527.32,1269.94,Net Banking,Kiran
+ORD0165,13/11/2025,CUST299,Aarav,37,Male,Delhi,Delhi,Desk,Furniture,3,342.28,5,975.5,650.73,324.77,Net Banking,Sunita
+ORD0166,09/06/2025,CUST196,Vivaan,26,Male,Mumbai,Maharashtra,Phone,Electronics,8,1333.16,0,10665.28,7989.14,2676.14,Credit Card,Mohan
+ORD0167,08/12/2025,CUST065,Nikhil,29,Male,Mumbai,Maharashtra,Desk,Furniture,2,1418.66,5,2695.45,1630.63,1064.82,Debit Card,Anil
+ORD0168,07/02/2025,CUST006,Sneha,46,Male,Mumbai,Maharashtra,Chair,Furniture,3,1468.57,10,3965.14,2847.48,1117.66,Net Banking,Anil
+ORD0169,25/11/2025,CUST295,Aisha,41,Female,Bengaluru,Karnataka,Chair,Furniture,2,1400.43,5,2660.82,1622.89,1037.93,UPI,Kiran
+ORD0170,16/02/2025,CUST049,Diya,57,Male,Hyderabad,Telangana,Headphones,Electronics,1,615.81,10,554.23,455.14,99.09,Credit Card,Mohan
+ORD0171,16/05/2025,CUST115,Rohan,26,Female,Pune,Maharashtra,Phone,Electronics,2,180.49,20,288.78,218.63,70.15,Cash,Ramesh
+ORD0172,26/05/2025,CUST087,Vivaan,61,Female,Mumbai,Maharashtra,Pen,Stationery,4,841.86,10,3030.7,2521.33,509.37,Net Banking,Sunita
+ORD0173,29/11/2025,CUST142,Diya,53,Male,Bengaluru,Karnataka,Backpack,Accessories,4,1137.67,5,4323.15,3505.77,817.38,Net Banking,Mohan
+ORD0174,15/04/2025,CUST164,Priya,62,Male,Mumbai,Maharashtra,Pen,Stationery,1,120.53,15,102.45,64.35,38.1,Net Banking,Kiran
+ORD0175,10/10/2025,CUST296,Anaya,42,Male,Chennai,Tamil Nadu,Desk,Furniture,5,1186.09,0,5930.45,4449.25,1481.2,UPI,Anil
+ORD0176,15/01/2025,CUST033,Anaya,21,Male,Hyderabad,Telangana,Pen,Stationery,8,1486.53,0,11892.24,7970.46,3921.78,Debit Card,Anil
+ORD0177,19/05/2025,CUST165,Sneha,51,Female,Chennai,Tamil Nadu,Desk,Furniture,3,1316.28,5,3751.4,2673.1,1078.3,UPI,Deepa
+ORD0178,10/02/2025,CUST259,Nikhil,25,Female,Chennai,Tamil Nadu,Laptop,Electronics,8,1363.49,5,10362.52,6748.91,3613.61,Credit Card,Mohan
+ORD0179,23/12/2025,CUST029,Kavya,63,Female,Chennai,Tamil Nadu,Phone,Electronics,8,1405.25,5,10679.9,6728.99,3950.91,Debit Card,Kiran
+ORD0180,14/10/2025,CUST040,Varun,61,Male,Chennai,Tamil Nadu,Pen,Stationery,2,1281.97,10,2307.55,1666.33,641.22,Debit Card,Mohan
+ORD0181,02/12/2025,CUST255,Pooja,50,Male,Mumbai,Maharashtra,Backpack,Accessories,7,787.56,5,5237.27,3888.47,1348.8,Cash,Deepa
+ORD0182,27/04/2025,CUST069,Neha,37,Male,Hyderabad,Telangana,Phone,Electronics,5,1278.07,10,5751.31,4072.48,1678.83,Credit Card,Sunita
+ORD0183,07/10/2025,CUST094,Varun,31,Female,Hyderabad,Telangana,Phone,Electronics,5,965.89,5,4587.98,3852.89,735.09,Credit Card,Mohan
+ORD0184,07/08/2025,CUST133,Anaya,43,Male,Pune,Maharashtra,Notebook,Stationery,2,878.1,20,1404.96,1082.3,322.66,Cash,Kiran
+ORD0185,06/04/2025,CUST150,Rahul,31,Male,Delhi,Delhi,Laptop,Electronics,3,1221.74,20,2932.18,2406.19,525.99,Cash,Mohan
+ORD0186,07/07/2025,CUST076,Rohan,41,Female,Chennai,Tamil Nadu,Desk,Furniture,8,260.47,10,1875.38,1375.26,500.12,Net Banking,Deepa
+ORD0187,01/11/2025,CUST149,Anaya,38,Female,Bengaluru,Karnataka,Desk,Furniture,4,579.31,5,2201.38,1265.76,935.62,Net Banking,Mohan
+ORD0188,12/01/2025,CUST025,Rahul,65,Male,Mumbai,Maharashtra,Pen,Stationery,6,431.14,5,2457.5,1487.36,970.14,UPI,Mohan
+ORD0189,20/06/2025,CUST086,Aarav,45,Female,Pune,Maharashtra,Pen,Stationery,6,762.1,15,3886.71,2249.25,1637.46,Net Banking,Mohan
+ORD0190,28/12/2025,CUST065,Meera,42,Male,Pune,Maharashtra,Notebook,Stationery,7,495.36,0,3467.52,2011.01,1456.51,Net Banking,Ramesh
+ORD0191,18/11/2025,CUST226,Neha,18,Female,Delhi,Delhi,Pen,Stationery,6,371.4,5,2116.98,1409.33,707.65,UPI,Deepa
+ORD0192,12/04/2025,CUST164,Aarav,20,Female,Delhi,Delhi,Laptop,Electronics,2,53.95,0,107.9,69.81,38.09,Debit Card,Ramesh
+ORD0193,27/09/2025,CUST036,Riya,56,Female,Chennai,Tamil Nadu,Phone,Electronics,7,880.77,15,5240.58,4189.24,1051.34,Cash,Deepa
+ORD0194,14/04/2025,CUST103,Aarav,61,Female,Bengaluru,Karnataka,Pen,Stationery,5,64.39,15,273.66,151.2,122.46,UPI,Anil
+ORD0195,11/06/2025,CUST062,Aisha,41,Female,Hyderabad,Telangana,Notebook,Stationery,1,1162.13,20,929.7,694.63,235.07,Cash,Deepa
+ORD0196,27/06/2025,CUST035,Karan,43,Female,Hyderabad,Telangana,Headphones,Electronics,8,187.68,20,1201.15,816.45,384.7,UPI,Sunita
+ORD0197,05/09/2025,CUST226,Arjun,38,Male,Hyderabad,Telangana,Desk,Furniture,3,824.11,0,2472.33,1701.58,770.75,UPI,Ramesh
+ORD0198,12/07/2025,CUST037,Rahul,49,Female,Bengaluru,Karnataka,Backpack,Accessories,3,1082.35,10,2922.34,2418.47,503.87,Debit Card,Kiran
+ORD0199,09/11/2025,CUST162,Sneha,39,Female,Chennai,Tamil Nadu,Phone,Electronics,6,1454.95,20,6983.76,4938.61,2045.15,Cash,Sunita
+ORD0200,03/06/2025,CUST109,Neha,42,Female,Mumbai,Maharashtra,Backpack,Accessories,6,5.88,10,31.75,26.22,5.53,Credit Card,Deepa
+ORD0201,29/06/2025,CUST107,Anaya,29,Female,Bengaluru,Karnataka,Phone,Electronics,8,497.66,0,3981.28,3128.22,853.06,Debit Card,Mohan
+ORD0202,19/01/2025,CUST203,Rahul,57,Female,Bengaluru,Karnataka,Phone,Electronics,8,49.02,5,372.55,305.8,66.75,Net Banking,Deepa
+ORD0203,29/09/2025,CUST196,Rahul,25,Female,Pune,Maharashtra,Backpack,Accessories,8,1234.15,10,8885.88,5719.1,3166.78,Credit Card,Deepa
+ORD0204,17/07/2025,CUST289,Diya,25,Male,Delhi,Delhi,Chair,Furniture,8,653.55,0,5228.4,3544.43,1683.97,UPI,Mohan
+ORD0205,29/08/2025,CUST191,Priya,39,Male,Pune,Maharashtra,Phone,Electronics,6,1061.71,20,5096.21,4278.33,817.88,UPI,Deepa
+ORD0206,11/06/2025,CUST092,Rahul,44,Female,Chennai,Tamil Nadu,Phone,Electronics,8,245.45,10,1767.24,1231.66,535.58,Credit Card,Anil
+ORD0207,28/03/2025,CUST240,Nikhil,31,Female,Pune,Maharashtra,Phone,Electronics,2,1420.46,10,2556.83,1908.29,648.54,Debit Card,Sunita
+ORD0208,03/03/2025,CUST130,Aisha,65,Male,Hyderabad,Telangana,Laptop,Electronics,4,194.5,0,778,603.84,174.16,Cash,Kiran
+ORD0209,10/11/2025,CUST280,Priya,63,Female,Hyderabad,Telangana,Notebook,Stationery,2,500.34,15,850.58,485.6,364.98,Credit Card,Kiran
+ORD0210,30/07/2025,CUST241,Ishaan,32,Male,Delhi,Delhi,Chair,Furniture,1,827.52,20,662.02,413.95,248.07,Credit Card,Ramesh
+ORD0211,15/01/2025,CUST183,Karan,53,Male,Hyderabad,Telangana,Backpack,Accessories,8,283.29,0,2266.32,1497.1,769.22,Credit Card,Anil
+ORD0212,07/10/2025,CUST233,Rahul,34,Female,Bengaluru,Karnataka,Notebook,Stationery,3,346.05,5,986.24,817.91,168.33,Net Banking,Ramesh
+ORD0213,03/12/2025,CUST235,Arjun,29,Male,Hyderabad,Telangana,Backpack,Accessories,4,970.61,0,3882.44,2195.83,1686.61,UPI,Kiran
+ORD0214,16/08/2025,CUST202,Neha,58,Male,Bengaluru,Karnataka,Notebook,Stationery,7,659.44,10,4154.47,3095.66,1058.81,Debit Card,Kiran
+ORD0215,02/10/2025,CUST295,Aarav,53,Female,Hyderabad,Telangana,Backpack,Accessories,6,1224.3,20,5876.64,3388.24,2488.4,Debit Card,Deepa
+ORD0216,17/02/2025,CUST029,Diya,39,Female,Mumbai,Maharashtra,Backpack,Accessories,7,1025.21,20,5741.18,3593.01,2148.17,Credit Card,Sunita
+ORD0217,03/04/2025,CUST290,Ishaan,19,Male,Chennai,Tamil Nadu,Notebook,Stationery,6,9.64,10,52.06,43.3,8.76,UPI,Anil
+ORD0218,21/09/2025,CUST087,Arjun,37,Male,Hyderabad,Telangana,Pen,Stationery,5,479.63,10,2158.34,1774.45,383.89,Credit Card,Deepa
+ORD0219,09/03/2025,CUST293,Meera,31,Female,Hyderabad,Telangana,Desk,Furniture,3,947.88,10,2559.28,1998.95,560.33,Cash,Mohan
+ORD0220,06/10/2025,CUST287,Nikhil,52,Male,Bengaluru,Karnataka,Laptop,Electronics,1,692.94,0,692.94,446.52,246.42,UPI,Deepa
+ORD0221,10/09/2025,CUST016,Aisha,45,Male,Delhi,Delhi,Desk,Furniture,5,474.17,10,2133.76,1569.67,564.09,Cash,Deepa
+ORD0222,27/01/2025,CUST162,Varun,54,Female,Delhi,Delhi,Pen,Stationery,2,801.74,0,1603.48,1106.7,496.78,Credit Card,Anil
+ORD0223,19/02/2025,CUST204,Pooja,51,Female,Chennai,Tamil Nadu,Desk,Furniture,2,218.38,15,371.25,271.74,99.51,Net Banking,Ramesh
+ORD0224,06/01/2025,CUST244,Rahul,61,Male,Chennai,Tamil Nadu,Backpack,Accessories,6,1225.25,0,7351.5,4705.03,2646.47,UPI,Sunita
+ORD0225,18/05/2025,CUST059,Priya,54,Female,Hyderabad,Telangana,Laptop,Electronics,3,79.48,20,190.75,118.66,72.09,Credit Card,Ramesh
+ORD0226,24/01/2025,CUST078,Karan,65,Female,Mumbai,Maharashtra,Backpack,Accessories,6,316.36,10,1708.34,1296.19,412.15,Cash,Sunita
+ORD0227,24/08/2025,CUST122,Sneha,59,Male,Pune,Maharashtra,Chair,Furniture,1,997.86,10,898.07,756.96,141.11,UPI,Ramesh
+ORD0228,10/04/2025,CUST266,Karan,39,Female,Bengaluru,Karnataka,Chair,Furniture,1,1181.72,15,1004.46,730.56,273.9,UPI,Ramesh
+ORD0229,30/06/2025,CUST256,Rahul,26,Female,Chennai,Tamil Nadu,Notebook,Stationery,2,551.39,20,882.22,529.72,352.5,Debit Card,Kiran
+ORD0230,12/07/2025,CUST228,Varun,27,Male,Pune,Maharashtra,Headphones,Electronics,1,1023.17,20,818.54,579.02,239.52,Cash,Anil
+ORD0231,01/03/2025,CUST174,Priya,33,Male,Bengaluru,Karnataka,Backpack,Accessories,4,32.94,10,118.58,91.48,27.1,Net Banking,Deepa
+ORD0232,05/09/2025,CUST071,Rohan,21,Male,Pune,Maharashtra,Backpack,Accessories,8,16.27,20,104.13,87.8,16.33,Net Banking,Anil
+ORD0233,09/03/2025,CUST069,Vivaan,45,Female,Chennai,Tamil Nadu,Backpack,Accessories,3,777.32,0,2331.96,1423.17,908.79,Debit Card,Deepa
+ORD0234,22/05/2025,CUST053,Ishaan,26,Female,Hyderabad,Telangana,Desk,Furniture,1,358.17,5,340.26,251.74,88.52,Credit Card,Kiran
+ORD0235,22/11/2025,CUST014,Rahul,37,Female,Chennai,Tamil Nadu,Chair,Furniture,1,573.26,0,573.26,323.84,249.42,Debit Card,Mohan
+ORD0236,30/12/2025,CUST142,Sneha,22,Male,Pune,Maharashtra,Chair,Furniture,1,670.26,15,569.72,350.67,219.05,Cash,Kiran
+ORD0237,10/03/2025,CUST025,Pooja,52,Male,Bengaluru,Karnataka,Chair,Furniture,7,116.13,15,690.97,517.86,173.11,Credit Card,Sunita
+ORD0238,08/12/2025,CUST264,Meera,22,Female,Chennai,Tamil Nadu,Backpack,Accessories,8,204.95,15,1393.66,1043.25,350.41,Cash,Kiran
+ORD0239,01/03/2025,CUST178,Nikhil,29,Female,Chennai,Tamil Nadu,Pen,Stationery,1,724.39,10,651.95,518.74,133.21,Debit Card,Deepa
+ORD0240,22/08/2025,CUST163,Karan,23,Female,Pune,Maharashtra,Headphones,Electronics,1,1401.96,10,1261.76,913.4,348.36,Credit Card,Ramesh
+ORD0241,04/11/2025,CUST128,Nikhil,51,Female,Bengaluru,Karnataka,Phone,Electronics,7,1370.64,0,9594.48,7088.97,2505.51,Credit Card,Mohan
+ORD0242,27/11/2025,CUST250,Rohan,29,Female,Hyderabad,Telangana,Phone,Electronics,4,819.7,0,3278.8,2237.01,1041.79,Debit Card,Sunita
+ORD0243,08/05/2025,CUST042,Nikhil,57,Female,Bengaluru,Karnataka,Pen,Stationery,1,553.66,15,470.61,292.17,178.44,Debit Card,Sunita
+ORD0244,26/10/2025,CUST033,Pooja,61,Male,Hyderabad,Telangana,Pen,Stationery,6,1124.69,20,5398.51,3320.1,2078.41,UPI,Deepa
+ORD0245,09/09/2025,CUST045,Kavya,47,Male,Chennai,Tamil Nadu,Headphones,Electronics,7,259.6,15,1544.62,924.59,620.03,Net Banking,Ramesh
+ORD0246,23/08/2025,CUST047,Rohan,60,Female,Delhi,Delhi,Desk,Furniture,2,1135.6,0,2271.2,1395.81,875.39,Cash,Mohan
+ORD0247,20/11/2025,CUST239,Karan,56,Female,Chennai,Tamil Nadu,Backpack,Accessories,5,444.12,15,1887.51,1590.59,296.92,Net Banking,Mohan
+ORD0248,18/07/2025,CUST244,Vivaan,44,Male,Delhi,Delhi,Laptop,Electronics,5,340.68,20,1362.72,880.98,481.74,Cash,Anil
+ORD0249,22/08/2025,CUST038,Arjun,19,Female,Bengaluru,Karnataka,Phone,Electronics,6,574.44,10,3101.98,2193.88,908.1,Net Banking,Deepa
+ORD0250,22/04/2025,CUST097,Aisha,20,Female,Pune,Maharashtra,Backpack,Accessories,8,795.88,0,6367.04,5114.81,1252.23,Net Banking,Ramesh
+ORD0251,25/10/2025,CUST009,Aditya,51,Male,Bengaluru,Karnataka,Phone,Electronics,1,216.51,15,184.03,136.07,47.96,Cash,Anil
+ORD0252,22/09/2025,CUST143,Aditya,49,Male,Hyderabad,Telangana,Phone,Electronics,2,1147.59,5,2180.42,1341.86,838.56,Cash,Mohan
+ORD0253,10/04/2025,CUST249,Kavya,39,Female,Pune,Maharashtra,Pen,Stationery,4,289.23,20,925.54,676.43,249.11,Debit Card,Ramesh
+ORD0254,05/09/2025,CUST024,Ishaan,31,Male,Delhi,Delhi,Laptop,Electronics,2,1408.73,0,2817.46,1753.05,1064.41,UPI,Ramesh
+ORD0255,02/05/2025,CUST052,Riya,52,Female,Mumbai,Maharashtra,Phone,Electronics,1,119.32,0,119.32,76.88,42.44,Credit Card,Mohan
+ORD0256,17/12/2025,CUST048,Rohan,45,Female,Chennai,Tamil Nadu,Pen,Stationery,6,178.07,5,1015,756.26,258.74,Debit Card,Sunita
+ORD0257,09/03/2025,CUST091,Priya,65,Female,Hyderabad,Telangana,Desk,Furniture,6,727.16,10,3926.66,3331.09,595.57,Credit Card,Mohan
+ORD0258,19/04/2025,CUST018,Vivaan,59,Male,Chennai,Tamil Nadu,Chair,Furniture,2,57.61,5,109.46,89.45,20.01,Credit Card,Ramesh
+ORD0259,26/09/2025,CUST185,Riya,40,Female,Pune,Maharashtra,Backpack,Accessories,2,117.86,5,223.93,129.41,94.52,Net Banking,Sunita
+ORD0260,03/02/2025,CUST177,Varun,37,Male,Pune,Maharashtra,Backpack,Accessories,7,475.25,15,2827.74,1852.34,975.4,UPI,Deepa
+ORD0261,14/10/2025,CUST156,Priya,56,Female,Chennai,Tamil Nadu,Notebook,Stationery,2,227.44,15,386.65,319.7,66.95,UPI,Kiran
+ORD0262,01/08/2025,CUST275,Priya,38,Female,Pune,Maharashtra,Desk,Furniture,3,120.06,0,360.18,292.4,67.78,Cash,Ramesh
+ORD0263,02/10/2025,CUST220,Aditya,45,Female,Delhi,Delhi,Notebook,Stationery,5,151.39,15,643.41,419.43,223.98,Cash,Mohan
+ORD0264,28/07/2025,CUST226,Riya,24,Male,Chennai,Tamil Nadu,Notebook,Stationery,7,1101.99,10,6942.54,4574.03,2368.51,UPI,Ramesh
+ORD0265,24/11/2025,CUST111,Aarav,19,Female,Chennai,Tamil Nadu,Laptop,Electronics,2,1045.79,15,1777.84,1001.42,776.42,Net Banking,Mohan
+ORD0266,19/12/2025,CUST109,Kavya,39,Male,Hyderabad,Telangana,Chair,Furniture,3,67.42,20,161.81,99.7,62.11,Net Banking,Ramesh
+ORD0267,31/03/2025,CUST004,Nikhil,18,Female,Mumbai,Maharashtra,Chair,Furniture,6,1022.16,20,4906.37,3298.3,1608.07,UPI,Deepa
+ORD0268,12/01/2025,CUST123,Diya,57,Female,Delhi,Delhi,Headphones,Electronics,7,864.08,20,4838.85,2675.56,2163.29,Debit Card,Anil
+ORD0269,26/07/2025,CUST206,Karan,24,Female,Mumbai,Maharashtra,Phone,Electronics,2,930.73,10,1675.31,1301.66,373.65,UPI,Mohan
+ORD0270,01/12/2025,CUST156,Aditya,43,Male,Delhi,Delhi,Desk,Furniture,4,1363.11,15,4634.57,3091.71,1542.86,Debit Card,Sunita
+ORD0271,06/09/2025,CUST104,Anaya,28,Female,Pune,Maharashtra,Chair,Furniture,8,788.46,15,5361.53,4283.98,1077.55,Cash,Ramesh
+ORD0272,07/10/2025,CUST125,Diya,31,Female,Mumbai,Maharashtra,Headphones,Electronics,7,972.25,5,6465.46,4238.46,2227,UPI,Sunita
+ORD0273,28/12/2025,CUST177,Aisha,34,Female,Delhi,Delhi,Phone,Electronics,4,543.18,10,1955.45,1342.39,613.06,Credit Card,Kiran
+ORD0274,24/09/2025,CUST175,Arjun,37,Female,Pune,Maharashtra,Notebook,Stationery,4,652.21,20,2087.07,1355.02,732.05,Net Banking,Ramesh
+ORD0275,02/09/2025,CUST284,Nikhil,62,Male,Chennai,Tamil Nadu,Notebook,Stationery,8,1163.01,20,7443.26,5833.93,1609.33,Debit Card,Mohan
+ORD0276,02/03/2025,CUST271,Nikhil,26,Female,Delhi,Delhi,Notebook,Stationery,7,754.26,0,5279.82,4352.23,927.59,Cash,Ramesh
+ORD0277,25/09/2025,CUST109,Priya,62,Male,Bengaluru,Karnataka,Chair,Furniture,6,663.44,0,3980.64,3190.6,790.04,Credit Card,Sunita
+ORD0278,28/10/2025,CUST170,Anaya,62,Female,Delhi,Delhi,Desk,Furniture,2,684.18,15,1163.11,827.67,335.44,Debit Card,Sunita
+ORD0279,14/08/2025,CUST282,Sneha,47,Male,Hyderabad,Telangana,Desk,Furniture,5,395.33,20,1581.32,1188.47,392.85,Net Banking,Ramesh
+ORD0280,09/03/2025,CUST179,Pooja,28,Female,Bengaluru,Karnataka,Chair,Furniture,8,1033.19,20,6612.42,5611.2,1001.22,Credit Card,Kiran
+ORD0281,09/02/2025,CUST127,Meera,65,Male,Chennai,Tamil Nadu,Notebook,Stationery,1,83.59,0,83.59,56.84,26.75,UPI,Sunita
+ORD0282,26/08/2025,CUST285,Ishaan,36,Female,Chennai,Tamil Nadu,Headphones,Electronics,6,741.96,15,3784,2480.52,1303.48,Net Banking,Deepa
+ORD0283,30/04/2025,CUST108,Aarav,22,Female,Bengaluru,Karnataka,Phone,Electronics,5,1012.87,20,4051.48,3061.57,989.91,Net Banking,Deepa
+ORD0284,08/12/2025,CUST160,Anaya,22,Female,Pune,Maharashtra,Backpack,Accessories,1,918.16,5,872.25,496.71,375.54,Net Banking,Ramesh
+ORD0285,26/01/2025,CUST187,Rohan,30,Female,Hyderabad,Telangana,Chair,Furniture,7,1085.89,10,6841.11,4165.59,2675.52,Debit Card,Kiran
+ORD0286,03/08/2025,CUST093,Aarav,42,Female,Chennai,Tamil Nadu,Notebook,Stationery,2,237.54,5,451.33,336.15,115.18,Debit Card,Deepa
+ORD0287,28/06/2025,CUST080,Anaya,18,Female,Mumbai,Maharashtra,Desk,Furniture,3,1374.32,20,3298.37,2182.85,1115.52,UPI,Kiran
+ORD0288,30/03/2025,CUST079,Rohan,20,Male,Bengaluru,Karnataka,Notebook,Stationery,8,731.84,0,5854.72,3612.85,2241.87,Credit Card,Kiran
+ORD0289,20/03/2025,CUST009,Sneha,23,Female,Bengaluru,Karnataka,Notebook,Stationery,4,1440.47,10,5185.69,3673.7,1511.99,Debit Card,Anil
+ORD0290,03/11/2025,CUST003,Nikhil,58,Female,Bengaluru,Karnataka,Headphones,Electronics,5,101.93,5,484.17,312.01,172.16,UPI,Kiran
+ORD0291,15/04/2025,CUST076,Arjun,26,Female,Bengaluru,Karnataka,Backpack,Accessories,8,264.86,10,1906.99,1160.35,746.64,Net Banking,Kiran
+ORD0292,07/09/2025,CUST132,Meera,49,Male,Delhi,Delhi,Notebook,Stationery,6,833.31,5,4749.87,3921.29,828.58,UPI,Sunita
+ORD0293,08/06/2025,CUST011,Vivaan,34,Male,Mumbai,Maharashtra,Phone,Electronics,7,547.14,0,3829.98,3194.2,635.78,UPI,Mohan
+ORD0294,18/08/2025,CUST096,Rohan,43,Female,Delhi,Delhi,Chair,Furniture,8,413.72,5,3144.27,1747.35,1396.92,Credit Card,Deepa
+ORD0295,26/12/2025,CUST214,Aarav,38,Male,Hyderabad,Telangana,Pen,Stationery,3,1082.55,20,2598.12,2148.11,450.01,Net Banking,Sunita
+ORD0296,27/05/2025,CUST001,Aditya,31,Male,Delhi,Delhi,Laptop,Electronics,8,187.55,0,1500.4,877.38,623.02,Debit Card,Sunita
+ORD0297,04/04/2025,CUST147,Aditya,33,Female,Hyderabad,Telangana,Laptop,Electronics,8,491.84,5,3737.98,2380.05,1357.93,UPI,Sunita
+ORD0298,17/05/2025,CUST057,Anaya,50,Female,Chennai,Tamil Nadu,Backpack,Accessories,6,337.45,0,2024.7,1566.61,458.09,Debit Card,Anil
+ORD0299,07/05/2025,CUST012,Nikhil,27,Female,Delhi,Delhi,Headphones,Electronics,2,985.68,0,1971.36,1422.41,548.95,Debit Card,Anil
+ORD0300,09/04/2025,CUST206,Riya,60,Female,Hyderabad,Telangana,Desk,Furniture,1,128.73,20,102.98,68.72,34.26,UPI,Sunita
+ORD0301,15/07/2025,CUST014,Aditya,24,Female,Mumbai,Maharashtra,Desk,Furniture,6,1085.11,20,5208.53,3230.84,1977.69,Credit Card,Sunita
+ORD0302,17/04/2025,CUST173,Rohan,49,Male,Pune,Maharashtra,Laptop,Electronics,6,1203.88,15,6139.79,4652.83,1486.96,Cash,Ramesh
+ORD0303,08/01/2025,CUST159,Aisha,57,Female,Bengaluru,Karnataka,Phone,Electronics,2,1032.47,15,1755.2,1401.97,353.23,Net Banking,Mohan
+ORD0304,19/06/2025,CUST208,Priya,31,Male,Delhi,Delhi,Chair,Furniture,6,636.27,15,3244.98,2680.68,564.3,UPI,Ramesh
+ORD0305,12/02/2025,CUST178,Arjun,57,Female,Chennai,Tamil Nadu,Phone,Electronics,7,1465.77,15,8721.33,5773.43,2947.9,Net Banking,Sunita
+ORD0306,07/10/2025,CUST141,Pooja,23,Male,Mumbai,Maharashtra,Phone,Electronics,2,1190.97,20,1905.55,1125.65,779.9,Debit Card,Ramesh
+ORD0307,13/08/2025,CUST104,Priya,26,Female,Bengaluru,Karnataka,Chair,Furniture,3,565.28,10,1526.26,1269.79,256.47,Net Banking,Ramesh
+ORD0308,06/08/2025,CUST114,Rahul,32,Female,Hyderabad,Telangana,Desk,Furniture,5,680.22,20,2720.88,2166.36,554.52,Cash,Kiran
+ORD0309,09/11/2025,CUST061,Priya,33,Female,Bengaluru,Karnataka,Pen,Stationery,3,1324.39,20,3178.54,2145.73,1032.81,Credit Card,Anil
+ORD0310,25/10/2025,CUST024,Rohan,62,Female,Delhi,Delhi,Pen,Stationery,7,1326.05,0,9282.35,6878.54,2403.81,Debit Card,Mohan
+ORD0311,24/05/2025,CUST206,Sneha,45,Female,Bengaluru,Karnataka,Notebook,Stationery,4,19.21,0,76.84,51.35,25.49,Net Banking,Kiran
+ORD0312,24/09/2025,CUST158,Nikhil,48,Female,Hyderabad,Telangana,Pen,Stationery,2,755.19,15,1283.82,989.68,294.14,UPI,Mohan
+ORD0313,11/12/2025,CUST045,Sneha,28,Female,Delhi,Delhi,Backpack,Accessories,2,764.91,15,1300.35,987.48,312.87,Credit Card,Kiran
+ORD0314,29/09/2025,CUST086,Neha,35,Female,Bengaluru,Karnataka,Notebook,Stationery,3,322.93,20,775.03,539.17,235.86,Cash,Kiran
+ORD0315,06/10/2025,CUST073,Riya,59,Female,Bengaluru,Karnataka,Chair,Furniture,2,730.98,5,1388.86,881.88,506.98,Cash,Mohan
+ORD0316,01/03/2025,CUST293,Meera,53,Female,Mumbai,Maharashtra,Chair,Furniture,1,50.29,10,45.26,31.69,13.57,UPI,Mohan
+ORD0317,05/05/2025,CUST088,Priya,29,Female,Chennai,Tamil Nadu,Backpack,Accessories,6,415.13,15,2117.16,1282.49,834.67,Cash,Anil
+ORD0318,11/07/2025,CUST015,Sneha,31,Male,Hyderabad,Telangana,Headphones,Electronics,8,973.21,15,6617.83,5567.1,1050.73,Debit Card,Kiran
+ORD0319,16/09/2025,CUST235,Meera,19,Female,Mumbai,Maharashtra,Chair,Furniture,5,228.94,5,1087.46,664.61,422.85,Credit Card,Deepa
+ORD0320,02/08/2025,CUST005,Rohan,24,Female,Bengaluru,Karnataka,Pen,Stationery,5,463.66,15,1970.56,1176.05,794.51,Net Banking,Deepa
+ORD0321,16/06/2025,CUST248,Anaya,35,Female,Chennai,Tamil Nadu,Chair,Furniture,8,739.06,15,5025.61,3087.7,1937.91,UPI,Deepa
+ORD0322,12/08/2025,CUST053,Vivaan,46,Male,Bengaluru,Karnataka,Desk,Furniture,5,1461.89,0,7309.45,4642.22,2667.23,Debit Card,Sunita
+ORD0323,30/03/2025,CUST262,Aarav,57,Female,Mumbai,Maharashtra,Notebook,Stationery,7,22.24,0,155.68,108.92,46.76,UPI,Ramesh
+ORD0324,18/12/2025,CUST239,Pooja,44,Female,Bengaluru,Karnataka,Pen,Stationery,5,915.91,5,4350.57,2834.55,1516.02,Net Banking,Deepa
+ORD0325,11/05/2025,CUST069,Kavya,28,Male,Chennai,Tamil Nadu,Backpack,Accessories,7,229.92,15,1368.02,1126.66,241.36,Net Banking,Mohan
+ORD0326,16/08/2025,CUST172,Riya,42,Female,Mumbai,Maharashtra,Chair,Furniture,4,386.32,5,1468.02,1106.22,361.8,Cash,Anil
+ORD0327,14/03/2025,CUST017,Sneha,47,Male,Delhi,Delhi,Laptop,Electronics,1,443.82,10,399.44,316.8,82.64,Credit Card,Deepa
+ORD0328,27/10/2025,CUST296,Varun,65,Female,Chennai,Tamil Nadu,Notebook,Stationery,2,185.41,0,370.82,235.97,134.85,UPI,Sunita
+ORD0329,13/02/2025,CUST071,Kavya,52,Female,Pune,Maharashtra,Laptop,Electronics,5,1202.64,20,4810.56,3213.6,1596.96,Debit Card,Kiran
+ORD0330,28/01/2025,CUST247,Rahul,35,Female,Pune,Maharashtra,Desk,Furniture,4,704.55,15,2395.47,1406.67,988.8,Debit Card,Sunita
+ORD0331,05/11/2025,CUST189,Neha,35,Female,Mumbai,Maharashtra,Desk,Furniture,5,89.2,10,401.4,250.25,151.15,Net Banking,Sunita
+ORD0332,21/02/2025,CUST111,Meera,64,Female,Delhi,Delhi,Headphones,Electronics,1,274.66,15,233.46,195.19,38.27,UPI,Mohan
+ORD0333,06/07/2025,CUST080,Arjun,43,Male,Chennai,Tamil Nadu,Headphones,Electronics,5,190.84,10,858.78,562.51,296.27,Credit Card,Anil
+ORD0334,24/10/2025,CUST122,Neha,22,Female,Delhi,Delhi,Notebook,Stationery,6,193.36,0,1160.16,638.21,521.95,UPI,Kiran
+ORD0335,28/04/2025,CUST068,Arjun,26,Male,Delhi,Delhi,Pen,Stationery,7,1325.97,10,8353.61,4983.72,3369.89,Net Banking,Mohan
+ORD0336,22/07/2025,CUST020,Diya,34,Female,Bengaluru,Karnataka,Backpack,Accessories,5,364.15,20,1456.6,947.77,508.83,Debit Card,Anil
+ORD0337,18/01/2025,CUST221,Riya,33,Male,Bengaluru,Karnataka,Headphones,Electronics,7,917.73,0,6424.11,3872.21,2551.9,Credit Card,Kiran
+ORD0338,27/12/2025,CUST120,Rahul,64,Female,Hyderabad,Telangana,Backpack,Accessories,5,1325.65,0,6628.25,3660.73,2967.52,Debit Card,Deepa
+ORD0339,30/12/2025,CUST276,Aditya,35,Male,Hyderabad,Telangana,Phone,Electronics,1,1028.2,10,925.38,577.53,347.85,Cash,Mohan
+ORD0340,17/06/2025,CUST051,Varun,60,Male,Chennai,Tamil Nadu,Notebook,Stationery,7,258.46,10,1628.3,915.38,712.92,UPI,Mohan
+ORD0341,28/01/2025,CUST120,Arjun,50,Male,Delhi,Delhi,Chair,Furniture,6,645.01,5,3676.56,2517.76,1158.8,UPI,Deepa
+ORD0342,17/12/2025,CUST277,Arjun,41,Female,Hyderabad,Telangana,Laptop,Electronics,2,760.72,20,1217.15,949,268.15,Cash,Sunita
+ORD0343,18/08/2025,CUST065,Nikhil,26,Male,Hyderabad,Telangana,Phone,Electronics,4,1486.36,5,5648.17,4346.43,1301.74,UPI,Ramesh
+ORD0344,02/08/2025,CUST177,Karan,26,Female,Delhi,Delhi,Laptop,Electronics,8,1133.91,0,9071.28,7006.97,2064.31,Credit Card,Kiran
+ORD0345,09/04/2025,CUST235,Nikhil,28,Male,Hyderabad,Telangana,Chair,Furniture,7,926.4,5,6160.56,3480.45,2680.11,Credit Card,Kiran
+ORD0346,22/08/2025,CUST002,Aditya,39,Male,Delhi,Delhi,Desk,Furniture,7,672.68,0,4708.76,3046.02,1662.74,Net Banking,Mohan
+ORD0347,24/06/2025,CUST277,Priya,34,Female,Delhi,Delhi,Notebook,Stationery,7,285.77,20,1600.31,1076.63,523.68,Cash,Sunita
+ORD0348,22/04/2025,CUST094,Diya,40,Female,Hyderabad,Telangana,Chair,Furniture,5,965.12,10,4343.04,3530.13,812.91,Net Banking,Ramesh
+ORD0349,21/03/2025,CUST128,Meera,30,Female,Delhi,Delhi,Notebook,Stationery,2,219.98,20,351.97,213.42,138.55,Credit Card,Sunita
+ORD0350,28/06/2025,CUST085,Meera,48,Female,Mumbai,Maharashtra,Phone,Electronics,2,244.86,0,489.72,405.2,84.52,Cash,Sunita
+ORD0351,05/05/2025,CUST188,Rahul,65,Male,Bengaluru,Karnataka,Chair,Furniture,6,994.58,15,5072.36,4044.55,1027.81,UPI,Anil
+ORD0352,25/08/2025,CUST123,Varun,38,Female,Delhi,Delhi,Backpack,Accessories,7,560.23,5,3725.53,2909.36,816.17,Net Banking,Ramesh
+ORD0353,07/04/2025,CUST099,Neha,53,Female,Chennai,Tamil Nadu,Headphones,Electronics,4,649.91,0,2599.64,1815.65,783.99,Net Banking,Deepa
+ORD0354,17/04/2025,CUST260,Kavya,57,Female,Pune,Maharashtra,Phone,Electronics,8,137.54,20,880.26,582.87,297.39,Net Banking,Ramesh
+ORD0355,11/01/2025,CUST234,Varun,23,Male,Mumbai,Maharashtra,Notebook,Stationery,1,1314.96,20,1051.97,781.94,270.03,Debit Card,Kiran
+ORD0356,10/08/2025,CUST033,Diya,58,Female,Delhi,Delhi,Phone,Electronics,2,1033.51,0,2067.02,1623.02,444,Cash,Ramesh
+ORD0357,19/01/2025,CUST246,Arjun,21,Female,Delhi,Delhi,Headphones,Electronics,3,1049.07,0,3147.21,1899.94,1247.27,Cash,Deepa
+ORD0358,24/03/2025,CUST113,Nikhil,54,Male,Delhi,Delhi,Desk,Furniture,4,172.4,15,586.16,329.51,256.65,Debit Card,Mohan
+ORD0359,31/12/2025,CUST076,Meera,51,Female,Chennai,Tamil Nadu,Chair,Furniture,8,728.35,20,4661.44,2677.63,1983.81,Debit Card,Mohan
+ORD0360,30/09/2025,CUST003,Arjun,59,Female,Delhi,Delhi,Laptop,Electronics,3,653.38,20,1568.11,1190.28,377.83,Cash,Anil
+ORD0361,09/03/2025,CUST234,Varun,30,Female,Bengaluru,Karnataka,Headphones,Electronics,8,989.8,15,6730.64,5138.32,1592.32,Net Banking,Sunita
+ORD0362,03/06/2025,CUST100,Priya,46,Female,Hyderabad,Telangana,Desk,Furniture,5,153.58,15,652.72,546.12,106.6,Cash,Anil
+ORD0363,23/01/2025,CUST291,Karan,45,Male,Delhi,Delhi,Headphones,Electronics,8,120.36,0,962.88,598.35,364.53,Debit Card,Anil
+ORD0364,06/02/2025,CUST103,Aarav,30,Male,Mumbai,Maharashtra,Chair,Furniture,4,564.26,0,2257.04,1336.65,920.39,Debit Card,Ramesh
+ORD0365,18/03/2025,CUST115,Vivaan,56,Female,Delhi,Delhi,Phone,Electronics,7,498.23,0,3487.61,2259.17,1228.44,UPI,Anil
+ORD0366,07/08/2025,CUST025,Priya,34,Male,Delhi,Delhi,Phone,Electronics,6,1499.84,10,8099.14,5686.03,2413.11,Debit Card,Ramesh
+ORD0367,01/07/2025,CUST153,Rahul,44,Male,Pune,Maharashtra,Laptop,Electronics,8,1312.36,5,9973.94,7211.73,2762.21,Net Banking,Ramesh
+ORD0368,20/01/2025,CUST145,Varun,57,Female,Mumbai,Maharashtra,Headphones,Electronics,3,420.79,0,1262.37,916.46,345.91,Cash,Anil
+ORD0369,05/07/2025,CUST154,Priya,26,Female,Bengaluru,Karnataka,Desk,Furniture,1,448.3,20,358.64,228.8,129.84,Net Banking,Deepa
+ORD0370,03/11/2025,CUST294,Rahul,65,Female,Hyderabad,Telangana,Notebook,Stationery,2,826.67,0,1653.34,1041.31,612.03,Credit Card,Anil
+ORD0371,09/06/2025,CUST081,Priya,31,Male,Bengaluru,Karnataka,Backpack,Accessories,6,578.79,20,2778.19,2044.03,734.16,Cash,Mohan
+ORD0372,22/05/2025,CUST161,Neha,33,Female,Pune,Maharashtra,Notebook,Stationery,2,736.37,15,1251.83,1018.32,233.51,Credit Card,Kiran
+ORD0373,09/01/2025,CUST241,Anaya,43,Male,Bengaluru,Karnataka,Notebook,Stationery,6,517.54,20,2484.19,1944.34,539.85,Debit Card,Ramesh
+ORD0374,01/11/2025,CUST067,Aisha,24,Female,Chennai,Tamil Nadu,Phone,Electronics,2,823.47,10,1482.25,1029.1,453.15,Credit Card,Ramesh
+ORD0375,28/02/2025,CUST050,Kavya,34,Female,Delhi,Delhi,Notebook,Stationery,2,1065.78,0,2131.56,1398.79,732.77,UPI,Ramesh
+ORD0376,11/09/2025,CUST077,Rahul,22,Female,Hyderabad,Telangana,Chair,Furniture,2,604.39,10,1087.9,685.85,402.05,Cash,Kiran
+ORD0377,07/03/2025,CUST042,Varun,54,Male,Hyderabad,Telangana,Notebook,Stationery,7,996.72,20,5581.63,3126.3,2455.33,Net Banking,Anil
+ORD0378,04/05/2025,CUST072,Aditya,52,Female,Hyderabad,Telangana,Pen,Stationery,7,1499.73,0,10498.11,6367.34,4130.77,Net Banking,Anil
+ORD0379,25/06/2025,CUST058,Rohan,34,Female,Pune,Maharashtra,Notebook,Stationery,4,915.77,20,2930.46,1891.1,1039.36,UPI,Sunita
+ORD0380,24/11/2025,CUST257,Aarav,28,Male,Hyderabad,Telangana,Laptop,Electronics,4,1100.82,15,3742.79,2373.96,1368.83,Net Banking,Kiran
+ORD0381,06/10/2025,CUST295,Priya,36,Male,Bengaluru,Karnataka,Phone,Electronics,2,702.93,20,1124.69,679.3,445.39,Credit Card,Anil
+ORD0382,07/02/2025,CUST156,Aisha,51,Male,Mumbai,Maharashtra,Laptop,Electronics,4,1477.33,10,5318.39,3003.98,2314.41,UPI,Ramesh
+ORD0383,17/04/2025,CUST063,Arjun,24,Male,Delhi,Delhi,Laptop,Electronics,8,210.09,0,1680.72,967.96,712.76,Net Banking,Ramesh
+ORD0384,02/07/2025,CUST097,Aditya,55,Female,Hyderabad,Telangana,Desk,Furniture,4,256.21,5,973.6,613.22,360.38,Credit Card,Ramesh
+ORD0385,21/10/2025,CUST113,Aisha,62,Male,Pune,Maharashtra,Headphones,Electronics,2,864.18,20,1382.69,906.65,476.04,Debit Card,Mohan
+ORD0386,05/03/2025,CUST156,Aisha,21,Male,Delhi,Delhi,Phone,Electronics,3,1269.2,5,3617.22,2181.79,1435.43,Credit Card,Kiran
+ORD0387,21/12/2025,CUST287,Nikhil,42,Female,Hyderabad,Telangana,Phone,Electronics,5,1081.92,0,5409.6,4535.6,874,Cash,Deepa
+ORD0388,04/06/2025,CUST024,Sneha,56,Male,Chennai,Tamil Nadu,Phone,Electronics,8,1334.78,15,9076.5,6061.22,3015.28,Debit Card,Ramesh
+ORD0389,16/04/2025,CUST168,Karan,40,Female,Mumbai,Maharashtra,Notebook,Stationery,5,672.5,15,2858.12,1772.44,1085.68,Cash,Kiran
+ORD0390,11/11/2025,CUST284,Rahul,44,Female,Delhi,Delhi,Notebook,Stationery,8,360.9,10,2598.48,1991.6,606.88,Credit Card,Mohan
+ORD0391,02/05/2025,CUST135,Anaya,64,Male,Chennai,Tamil Nadu,Chair,Furniture,7,1407.56,5,9360.27,5962.07,3398.2,Credit Card,Kiran
+ORD0392,25/03/2025,CUST169,Pooja,59,Female,Delhi,Delhi,Pen,Stationery,3,572.71,15,1460.41,821.19,639.22,Cash,Deepa
+ORD0393,31/01/2025,CUST195,Aisha,57,Male,Delhi,Delhi,Backpack,Accessories,4,179.71,15,611.01,436.91,174.1,Cash,Anil
+ORD0394,04/11/2025,CUST232,Arjun,51,Male,Delhi,Delhi,Chair,Furniture,3,236.02,10,637.25,498.8,138.45,Cash,Sunita
+ORD0395,14/10/2025,CUST155,Aarav,58,Female,Mumbai,Maharashtra,Phone,Electronics,5,687.87,0,3439.35,2324.2,1115.15,Net Banking,Sunita
+ORD0396,16/12/2025,CUST016,Ishaan,27,Male,Delhi,Delhi,Backpack,Accessories,4,27.94,0,111.76,64.85,46.91,Cash,Anil
+ORD0397,25/12/2025,CUST132,Neha,31,Male,Delhi,Delhi,Chair,Furniture,5,1275.5,10,5739.75,4392.1,1347.65,Credit Card,Deepa
+ORD0398,06/07/2025,CUST072,Kavya,30,Male,Bengaluru,Karnataka,Headphones,Electronics,3,1027.62,20,2466.29,1543.88,922.41,Debit Card,Mohan
+ORD0399,05/02/2025,CUST160,Nikhil,51,Male,Chennai,Tamil Nadu,Notebook,Stationery,8,1422.75,5,10812.9,7011.46,3801.44,Cash,Kiran
+ORD0400,18/10/2025,CUST147,Aditya,52,Female,Chennai,Tamil Nadu,Desk,Furniture,2,187.12,5,355.53,276.73,78.8,Net Banking,Mohan
+ORD0401,24/08/2025,CUST297,Vivaan,48,Female,Pune,Maharashtra,Chair,Furniture,7,73.48,15,437.21,263.05,174.16,Debit Card,Ramesh
+ORD0402,24/01/2025,CUST059,Rahul,25,Female,Chennai,Tamil Nadu,Backpack,Accessories,5,637.88,15,2710.99,1700.87,1010.12,Cash,Anil
+ORD0403,21/01/2025,CUST156,Rahul,47,Male,Pune,Maharashtra,Phone,Electronics,7,677.76,5,4507.1,2597.1,1910,UPI,Kiran
+ORD0404,11/03/2025,CUST143,Sneha,41,Male,Pune,Maharashtra,Pen,Stationery,5,691.8,10,3113.1,2148.19,964.91,UPI,Mohan
+ORD0405,09/11/2025,CUST249,Anaya,25,Female,Bengaluru,Karnataka,Chair,Furniture,4,1175.34,5,4466.29,2596.52,1869.77,UPI,Deepa
+ORD0406,24/09/2025,CUST236,Pooja,61,Male,Bengaluru,Karnataka,Notebook,Stationery,1,258.88,10,232.99,151.5,81.49,Net Banking,Sunita
+ORD0407,07/06/2025,CUST098,Pooja,22,Female,Hyderabad,Telangana,Headphones,Electronics,6,658.66,10,3556.76,2293.61,1263.15,Net Banking,Kiran
+ORD0408,11/03/2025,CUST271,Varun,48,Male,Chennai,Tamil Nadu,Pen,Stationery,8,563.52,5,4282.75,2707.08,1575.67,Debit Card,Kiran
+ORD0409,14/11/2025,CUST011,Diya,43,Male,Hyderabad,Telangana,Chair,Furniture,6,744.48,15,3796.85,3162.3,634.55,Debit Card,Mohan
+ORD0410,19/03/2025,CUST179,Rohan,27,Female,Hyderabad,Telangana,Backpack,Accessories,7,1068.35,5,7104.53,5391.94,1712.59,Debit Card,Anil
+ORD0411,27/03/2025,CUST185,Varun,54,Male,Hyderabad,Telangana,Chair,Furniture,5,1433.51,0,7167.55,4791.29,2376.26,Cash,Ramesh
+ORD0412,24/05/2025,CUST191,Vivaan,50,Female,Pune,Maharashtra,Pen,Stationery,3,1248.26,15,3183.06,1818.82,1364.24,Net Banking,Anil
+ORD0413,27/11/2025,CUST175,Sneha,41,Female,Pune,Maharashtra,Phone,Electronics,8,102.67,5,780.29,508.4,271.89,Credit Card,Sunita
+ORD0414,24/12/2025,CUST271,Rohan,50,Male,Hyderabad,Telangana,Phone,Electronics,8,149.01,0,1192.08,892.12,299.96,Debit Card,Ramesh
+ORD0415,05/08/2025,CUST038,Ishaan,37,Female,Chennai,Tamil Nadu,Laptop,Electronics,8,746.26,0,5970.08,3843.06,2127.02,UPI,Anil
+ORD0416,02/12/2025,CUST062,Pooja,20,Male,Delhi,Delhi,Laptop,Electronics,1,370.87,20,296.7,187.41,109.29,Debit Card,Deepa
+ORD0417,29/07/2025,CUST107,Pooja,31,Male,Delhi,Delhi,Backpack,Accessories,8,125.22,0,1001.76,685.13,316.63,Cash,Mohan
+ORD0418,18/09/2025,CUST058,Neha,19,Male,Chennai,Tamil Nadu,Chair,Furniture,6,413.69,20,1985.71,1289.35,696.36,UPI,Mohan
+ORD0419,21/04/2025,CUST185,Varun,64,Female,Delhi,Delhi,Notebook,Stationery,5,704.95,0,3524.75,2740.15,784.6,UPI,Deepa
+ORD0420,12/12/2025,CUST203,Ishaan,61,Male,Mumbai,Maharashtra,Notebook,Stationery,2,602.7,10,1084.86,807.22,277.64,Cash,Kiran
+ORD0421,11/06/2025,CUST075,Arjun,32,Female,Chennai,Tamil Nadu,Laptop,Electronics,6,722.8,10,3903.12,2334.31,1568.81,Cash,Kiran
+ORD0422,10/07/2025,CUST019,Meera,42,Male,Pune,Maharashtra,Backpack,Accessories,2,1068.85,0,2137.7,1802.52,335.18,Net Banking,Ramesh
+ORD0423,21/09/2025,CUST159,Vivaan,57,Female,Chennai,Tamil Nadu,Desk,Furniture,1,631.76,0,631.76,458.29,173.47,Debit Card,Kiran
+ORD0424,02/04/2025,CUST169,Aarav,42,Female,Chennai,Tamil Nadu,Headphones,Electronics,1,296.63,10,266.97,198.72,68.25,Cash,Sunita
+ORD0425,15/11/2025,CUST045,Meera,52,Male,Delhi,Delhi,Pen,Stationery,6,1073.13,5,6116.84,4757.81,1359.03,UPI,Mohan
+ORD0426,09/04/2025,CUST176,Aisha,45,Female,Bengaluru,Karnataka,Phone,Electronics,8,882.04,15,5997.87,4766.15,1231.72,UPI,Deepa
+ORD0427,21/07/2025,CUST236,Pooja,60,Male,Pune,Maharashtra,Phone,Electronics,3,860.14,15,2193.36,1588.1,605.26,Credit Card,Anil
+ORD0428,05/12/2025,CUST274,Rohan,47,Male,Mumbai,Maharashtra,Phone,Electronics,4,347.37,5,1320.01,840.06,479.95,Credit Card,Kiran
+ORD0429,27/07/2025,CUST117,Vivaan,50,Male,Hyderabad,Telangana,Phone,Electronics,6,450.44,20,2162.11,1574.42,587.69,UPI,Kiran
+ORD0430,05/11/2025,CUST174,Aarav,51,Male,Hyderabad,Telangana,Chair,Furniture,8,78.27,5,594.85,436.26,158.59,Net Banking,Sunita
+ORD0431,26/07/2025,CUST134,Priya,20,Female,Mumbai,Maharashtra,Desk,Furniture,7,299.59,15,1782.56,1427.34,355.22,Debit Card,Anil
+ORD0432,20/02/2025,CUST228,Aarav,25,Male,Chennai,Tamil Nadu,Phone,Electronics,5,1046.77,5,4972.16,3036.37,1935.79,UPI,Deepa
+ORD0433,27/09/2025,CUST259,Anaya,55,Female,Bengaluru,Karnataka,Desk,Furniture,2,1112.02,10,2001.64,1573.14,428.5,Cash,Mohan
+ORD0434,01/03/2025,CUST041,Kavya,37,Female,Bengaluru,Karnataka,Chair,Furniture,5,807.09,15,3430.13,2728.17,701.96,Cash,Kiran
+ORD0435,18/07/2025,CUST031,Anaya,50,Male,Mumbai,Maharashtra,Chair,Furniture,4,1002.55,0,4010.2,2957.73,1052.47,Credit Card,Kiran
+ORD0436,10/07/2025,CUST057,Riya,53,Male,Mumbai,Maharashtra,Laptop,Electronics,4,1420.7,0,5682.8,3886.86,1795.94,Cash,Sunita
+ORD0437,06/03/2025,CUST088,Ishaan,24,Female,Bengaluru,Karnataka,Notebook,Stationery,4,760.25,10,2736.9,2037.2,699.7,Net Banking,Sunita
+ORD0438,30/03/2025,CUST188,Sneha,32,Male,Chennai,Tamil Nadu,Notebook,Stationery,5,902.28,5,4285.83,2805.42,1480.41,Cash,Ramesh
+ORD0439,18/05/2025,CUST055,Arjun,29,Male,Chennai,Tamil Nadu,Pen,Stationery,5,1213.07,0,6065.35,4070.29,1995.06,Credit Card,Anil
+ORD0440,30/10/2025,CUST181,Aarav,58,Male,Bengaluru,Karnataka,Headphones,Electronics,2,640.02,0,1280.04,958.37,321.67,Cash,Sunita
+ORD0441,02/06/2025,CUST182,Aisha,59,Female,Bengaluru,Karnataka,Notebook,Stationery,1,882.47,5,838.35,678.32,160.03,Debit Card,Anil
+ORD0442,17/12/2025,CUST149,Riya,28,Female,Hyderabad,Telangana,Chair,Furniture,8,814.12,0,6512.96,4156.81,2356.15,Debit Card,Kiran
+ORD0443,13/11/2025,CUST249,Aditya,23,Female,Delhi,Delhi,Phone,Electronics,3,420.94,15,1073.4,782.54,290.86,Debit Card,Mohan
+ORD0444,28/09/2025,CUST016,Aditya,59,Female,Mumbai,Maharashtra,Backpack,Accessories,4,92.09,10,331.52,240.55,90.97,Cash,Kiran
+ORD0445,13/07/2025,CUST067,Rahul,58,Female,Chennai,Tamil Nadu,Backpack,Accessories,7,895.93,5,5957.93,4614.98,1342.95,Credit Card,Sunita
+ORD0446,28/09/2025,CUST046,Aarav,18,Female,Bengaluru,Karnataka,Headphones,Electronics,3,856.09,0,2568.27,1449.01,1119.26,Net Banking,Anil
+ORD0447,17/09/2025,CUST053,Aarav,41,Female,Bengaluru,Karnataka,Backpack,Accessories,6,655.22,10,3538.19,2990.63,547.56,Credit Card,Kiran
+ORD0448,31/05/2025,CUST124,Pooja,32,Male,Pune,Maharashtra,Backpack,Accessories,1,1149.93,5,1092.43,619.51,472.92,Debit Card,Deepa
+ORD0449,01/09/2025,CUST191,Aarav,44,Female,Mumbai,Maharashtra,Headphones,Electronics,5,480.44,10,2161.98,1280.68,881.3,Net Banking,Sunita
+ORD0450,19/09/2025,CUST112,Riya,48,Male,Bengaluru,Karnataka,Headphones,Electronics,2,606.49,20,970.38,661.66,308.72,Net Banking,Sunita
+ORD0451,21/10/2025,CUST150,Ishaan,19,Male,Pune,Maharashtra,Phone,Electronics,8,1127.92,0,9023.36,6403.47,2619.89,Debit Card,Sunita
+ORD0452,11/01/2025,CUST012,Anaya,41,Male,Delhi,Delhi,Headphones,Electronics,7,743.03,10,4681.09,3813.26,867.83,UPI,Deepa
+ORD0453,15/03/2025,CUST248,Priya,64,Female,Bengaluru,Karnataka,Notebook,Stationery,2,520.93,0,1041.86,677.38,364.48,Debit Card,Sunita
+ORD0454,25/02/2025,CUST259,Anaya,49,Male,Hyderabad,Telangana,Phone,Electronics,7,531.7,10,3349.71,2184.28,1165.43,UPI,Ramesh
+ORD0455,21/12/2025,CUST245,Meera,55,Female,Chennai,Tamil Nadu,Headphones,Electronics,5,752.91,20,3011.64,2066.63,945.01,Credit Card,Sunita
+ORD0456,13/10/2025,CUST097,Sneha,37,Female,Mumbai,Maharashtra,Notebook,Stationery,2,722.07,5,1371.93,811.31,560.62,Debit Card,Sunita
+ORD0457,29/03/2025,CUST056,Meera,41,Female,Bengaluru,Karnataka,Desk,Furniture,2,1280.77,0,2561.54,2091.41,470.13,Cash,Kiran
+ORD0458,27/04/2025,CUST271,Anaya,49,Male,Pune,Maharashtra,Pen,Stationery,5,1148.96,20,4595.84,2883.25,1712.59,Net Banking,Anil
+ORD0459,19/11/2025,CUST152,Varun,43,Female,Bengaluru,Karnataka,Desk,Furniture,4,1120.26,20,3584.83,2350.43,1234.4,Credit Card,Anil
+ORD0460,12/01/2025,CUST267,Varun,23,Male,Pune,Maharashtra,Backpack,Accessories,2,1487.19,0,2974.38,2519.04,455.34,UPI,Ramesh
+ORD0461,12/08/2025,CUST014,Anaya,21,Female,Delhi,Delhi,Backpack,Accessories,5,785.87,15,3339.95,2675.33,664.62,UPI,Mohan
+ORD0462,30/07/2025,CUST233,Karan,46,Male,Delhi,Delhi,Notebook,Stationery,4,138.21,0,552.84,451.5,101.34,Debit Card,Deepa
+ORD0463,11/12/2025,CUST221,Meera,22,Female,Bengaluru,Karnataka,Laptop,Electronics,4,152.99,20,489.57,394.89,94.68,Debit Card,Sunita
+ORD0464,29/06/2025,CUST295,Riya,32,Female,Bengaluru,Karnataka,Desk,Furniture,6,845.87,15,4313.94,2694.41,1619.53,Debit Card,Deepa
+ORD0465,09/12/2025,CUST251,Karan,48,Female,Bengaluru,Karnataka,Notebook,Stationery,2,765.33,5,1454.13,881.18,572.95,Net Banking,Mohan
+ORD0466,31/08/2025,CUST131,Aisha,45,Male,Pune,Maharashtra,Chair,Furniture,1,551.67,5,524.09,345.36,178.73,Credit Card,Ramesh
+ORD0467,11/03/2025,CUST256,Rahul,62,Female,Hyderabad,Telangana,Laptop,Electronics,2,578.31,0,1156.62,855.37,301.25,Debit Card,Anil
+ORD0468,24/07/2025,CUST162,Rahul,40,Female,Mumbai,Maharashtra,Pen,Stationery,5,77.84,15,330.82,233.27,97.55,Cash,Anil
+ORD0469,18/01/2025,CUST206,Aditya,38,Male,Mumbai,Maharashtra,Desk,Furniture,5,596.67,15,2535.85,2005.21,530.64,UPI,Ramesh
+ORD0470,19/02/2025,CUST197,Karan,42,Female,Mumbai,Maharashtra,Headphones,Electronics,6,317.31,15,1618.28,1112.53,505.75,Credit Card,Ramesh
+ORD0471,17/07/2025,CUST215,Ishaan,58,Female,Pune,Maharashtra,Pen,Stationery,2,705.14,20,1128.22,771.44,356.78,Credit Card,Sunita
+ORD0472,27/10/2025,CUST044,Rohan,56,Female,Chennai,Tamil Nadu,Phone,Electronics,3,12.56,10,33.91,23.56,10.35,Net Banking,Mohan
+ORD0473,05/03/2025,CUST175,Pooja,56,Male,Bengaluru,Karnataka,Desk,Furniture,7,824.86,20,4619.22,3212.82,1406.4,Net Banking,Anil
+ORD0474,11/02/2025,CUST281,Karan,19,Male,Hyderabad,Telangana,Laptop,Electronics,2,1024.76,5,1947.04,1362.88,584.16,Cash,Ramesh
+ORD0475,20/04/2025,CUST236,Aarav,48,Male,Bengaluru,Karnataka,Notebook,Stationery,2,324.88,10,584.78,395,189.78,Cash,Deepa
+ORD0476,09/10/2025,CUST066,Varun,57,Female,Hyderabad,Telangana,Laptop,Electronics,3,1463.09,10,3950.34,2478.32,1472.02,Cash,Anil
+ORD0477,11/04/2025,CUST088,Karan,58,Male,Hyderabad,Telangana,Pen,Stationery,7,222.97,15,1326.67,941.46,385.21,Credit Card,Sunita
+ORD0478,30/08/2025,CUST057,Meera,26,Male,Mumbai,Maharashtra,Pen,Stationery,4,1268.93,20,4060.58,3186.17,874.41,Credit Card,Kiran
+ORD0479,29/09/2025,CUST174,Arjun,55,Female,Delhi,Delhi,Laptop,Electronics,3,550.53,10,1486.43,1083.96,402.47,Net Banking,Anil
+ORD0480,09/01/2025,CUST163,Priya,61,Male,Delhi,Delhi,Phone,Electronics,4,1392.6,0,5570.4,4700.11,870.29,Net Banking,Ramesh
+ORD0481,25/09/2025,CUST226,Aditya,31,Male,Delhi,Delhi,Desk,Furniture,3,1332.65,20,3198.36,2517.73,680.63,UPI,Deepa
+ORD0482,10/09/2025,CUST142,Neha,22,Male,Bengaluru,Karnataka,Notebook,Stationery,6,457.96,20,2198.21,1751.02,447.19,Cash,Sunita
+ORD0483,23/02/2025,CUST117,Ishaan,45,Female,Chennai,Tamil Nadu,Pen,Stationery,1,227.27,10,204.54,117.51,87.03,Net Banking,Sunita
+ORD0484,15/01/2025,CUST027,Aisha,54,Male,Mumbai,Maharashtra,Pen,Stationery,1,349.58,0,349.58,203.21,146.37,Cash,Kiran
+ORD0485,23/01/2025,CUST186,Riya,54,Male,Chennai,Tamil Nadu,Desk,Furniture,7,743.34,0,5203.38,2904.44,2298.94,Net Banking,Kiran
+ORD0486,29/06/2025,CUST114,Varun,41,Male,Pune,Maharashtra,Backpack,Accessories,6,699.45,0,4196.7,3164.88,1031.82,Credit Card,Ramesh
+ORD0487,14/12/2025,CUST098,Anaya,36,Male,Hyderabad,Telangana,Desk,Furniture,8,503.47,0,4027.76,2616.37,1411.39,Cash,Anil
+ORD0488,04/05/2025,CUST090,Anaya,40,Female,Hyderabad,Telangana,Chair,Furniture,3,1416.68,0,4250.04,3056.87,1193.17,Net Banking,Mohan
+ORD0489,23/10/2025,CUST085,Aditya,39,Female,Chennai,Tamil Nadu,Chair,Furniture,4,764.92,5,2906.7,2458.23,448.47,Cash,Mohan
+ORD0490,26/02/2025,CUST238,Pooja,19,Female,Delhi,Delhi,Pen,Stationery,4,562.36,15,1912.02,1334.26,577.76,Credit Card,Ramesh
+ORD0491,10/10/2025,CUST150,Karan,58,Female,Mumbai,Maharashtra,Chair,Furniture,7,569.9,10,3590.37,2157.88,1432.49,Credit Card,Deepa
+ORD0492,16/02/2025,CUST061,Nikhil,58,Male,Chennai,Tamil Nadu,Laptop,Electronics,3,1194.54,20,2866.9,2004.21,862.69,Net Banking,Deepa
+ORD0493,13/08/2025,CUST260,Diya,51,Male,Hyderabad,Telangana,Chair,Furniture,3,318.24,15,811.51,536.75,274.76,Net Banking,Deepa
+ORD0494,16/09/2025,CUST244,Priya,24,Male,Chennai,Tamil Nadu,Desk,Furniture,8,47.8,5,363.28,301.47,61.81,Debit Card,Ramesh
+ORD0495,12/12/2025,CUST140,Varun,21,Male,Chennai,Tamil Nadu,Chair,Furniture,2,1323.61,10,2382.5,1329.56,1052.94,Credit Card,Sunita
+ORD0496,25/08/2025,CUST042,Neha,61,Female,Chennai,Tamil Nadu,Chair,Furniture,5,940.79,5,4468.75,2922.16,1546.59,Net Banking,Kiran
+ORD0497,14/07/2025,CUST098,Rahul,39,Male,Chennai,Tamil Nadu,Laptop,Electronics,6,1107.21,5,6311.1,3747.85,2563.25,Cash,Sunita
+ORD0498,06/12/2025,CUST121,Arjun,20,Female,Bengaluru,Karnataka,Phone,Electronics,7,876.53,20,4908.57,3242.33,1666.24,Credit Card,Mohan
+ORD0499,27/10/2025,CUST045,Aarav,63,Female,Pune,Maharashtra,Backpack,Accessories,1,72.77,10,65.49,55.22,10.27,Debit Card,Kiran
+ORD0500,03/04/2025,CUST248,Neha,45,Male,Delhi,Delhi,Backpack,Accessories,4,17.78,20,56.9,45.99,10.91,Net Banking,Kiran
+ORD0501,20/05/2025,CUST296,Pooja,63,Male,Mumbai,Maharashtra,Phone,Electronics,2,83.38,0,166.76,102.37,64.39,Debit Card,Deepa
+ORD0502,09/06/2025,CUST042,Meera,64,Female,Hyderabad,Telangana,Headphones,Electronics,7,1248.52,10,7865.68,5025.1,2840.58,Net Banking,Anil
+ORD0503,13/09/2025,CUST219,Ishaan,63,Male,Mumbai,Maharashtra,Pen,Stationery,5,1389,5,6597.75,3729.41,2868.34,UPI,Deepa
+ORD0504,26/09/2025,CUST114,Rahul,35,Male,Chennai,Tamil Nadu,Notebook,Stationery,6,1149.19,5,6550.38,3693.07,2857.31,Cash,Anil
+ORD0505,04/12/2025,CUST294,Riya,31,Female,Delhi,Delhi,Notebook,Stationery,2,991.87,0,1983.74,1443.86,539.88,Cash,Mohan
+ORD0506,28/03/2025,CUST052,Neha,30,Male,Pune,Maharashtra,Headphones,Electronics,4,1447.75,0,5791,3327.55,2463.45,Credit Card,Anil
+ORD0507,30/04/2025,CUST183,Priya,59,Female,Chennai,Tamil Nadu,Backpack,Accessories,4,71.5,0,286,204.36,81.64,Cash,Mohan
+ORD0508,04/10/2025,CUST221,Vivaan,36,Female,Chennai,Tamil Nadu,Phone,Electronics,5,49.25,20,197,109.62,87.38,Credit Card,Kiran
+ORD0509,26/01/2025,CUST221,Vivaan,34,Female,Bengaluru,Karnataka,Notebook,Stationery,5,1260.34,20,5041.36,3602.75,1438.61,Debit Card,Kiran
+ORD0510,16/07/2025,CUST201,Aditya,26,Male,Chennai,Tamil Nadu,Laptop,Electronics,4,561.07,0,2244.28,1733.55,510.73,Net Banking,Anil
+ORD0511,23/03/2025,CUST254,Meera,63,Female,Pune,Maharashtra,Pen,Stationery,7,1406.36,5,9352.29,6702.32,2649.97,Debit Card,Kiran
+ORD0512,22/07/2025,CUST005,Nikhil,26,Female,Chennai,Tamil Nadu,Chair,Furniture,4,511.55,5,1943.89,1489.37,454.52,Cash,Mohan
+ORD0513,29/07/2025,CUST032,Rohan,30,Male,Delhi,Delhi,Headphones,Electronics,4,1457.48,0,5829.92,3391.31,2438.61,Cash,Mohan
+ORD0514,13/06/2025,CUST279,Aditya,51,Male,Pune,Maharashtra,Notebook,Stationery,5,782.94,0,3914.7,2168.06,1746.64,Net Banking,Ramesh
+ORD0515,10/04/2025,CUST114,Neha,18,Male,Delhi,Delhi,Headphones,Electronics,8,1195.06,0,9560.48,7542.62,2017.86,UPI,Kiran
+ORD0516,09/03/2025,CUST018,Pooja,34,Male,Bengaluru,Karnataka,Backpack,Accessories,5,249.07,0,1245.35,730.61,514.74,UPI,Kiran
+ORD0517,03/09/2025,CUST034,Riya,42,Female,Pune,Maharashtra,Laptop,Electronics,6,358.51,0,2151.06,1492.71,658.35,Net Banking,Mohan
+ORD0518,08/04/2025,CUST004,Karan,29,Male,Mumbai,Maharashtra,Notebook,Stationery,2,833.02,0,1666.04,1194.26,471.78,Net Banking,Ramesh
+ORD0519,10/08/2025,CUST047,Sneha,63,Female,Delhi,Delhi,Desk,Furniture,7,1334.63,20,7473.93,4487.58,2986.35,Credit Card,Sunita
+ORD0520,15/07/2025,CUST247,Pooja,51,Female,Hyderabad,Telangana,Notebook,Stationery,5,1351.37,0,6756.85,4556.83,2200.02,Credit Card,Sunita
+ORD0521,24/04/2025,CUST031,Varun,28,Male,Mumbai,Maharashtra,Backpack,Accessories,4,1416.63,5,5383.19,3627.02,1756.17,Net Banking,Ramesh
+ORD0522,30/09/2025,CUST273,Nikhil,20,Female,Bengaluru,Karnataka,Pen,Stationery,8,300.58,10,2164.18,1812.2,351.98,Cash,Anil
+ORD0523,14/12/2025,CUST159,Kavya,61,Male,Bengaluru,Karnataka,Laptop,Electronics,8,84.98,0,679.84,510.76,169.08,Credit Card,Sunita
+ORD0524,26/08/2025,CUST278,Kavya,58,Male,Chennai,Tamil Nadu,Laptop,Electronics,2,1434.02,15,2437.83,1873.16,564.67,Debit Card,Kiran
+ORD0525,11/12/2025,CUST127,Meera,59,Male,Bengaluru,Karnataka,Backpack,Accessories,4,1083.31,5,4116.58,3190.88,925.7,Debit Card,Anil
+ORD0526,21/01/2025,CUST103,Anaya,62,Female,Pune,Maharashtra,Desk,Furniture,4,770.05,0,3080.2,2583.27,496.93,Cash,Mohan
+ORD0527,25/09/2025,CUST225,Rahul,44,Female,Bengaluru,Karnataka,Pen,Stationery,7,1486.51,5,9885.29,8135.86,1749.43,Credit Card,Mohan
+ORD0528,07/06/2025,CUST040,Sneha,35,Male,Delhi,Delhi,Desk,Furniture,1,1342.67,15,1141.27,959.12,182.15,Debit Card,Deepa
+ORD0529,16/03/2025,CUST159,Nikhil,48,Male,Delhi,Delhi,Phone,Electronics,3,439.49,5,1252.55,855.64,396.91,Debit Card,Deepa
+ORD0530,13/11/2025,CUST008,Sneha,42,Male,Hyderabad,Telangana,Notebook,Stationery,5,555.5,5,2638.62,1728.74,909.88,Debit Card,Mohan
+ORD0531,22/07/2025,CUST020,Aarav,53,Male,Mumbai,Maharashtra,Chair,Furniture,7,1395.93,10,8794.36,5464.48,3329.88,Debit Card,Kiran
+ORD0532,18/11/2025,CUST239,Arjun,42,Female,Bengaluru,Karnataka,Pen,Stationery,7,1249.62,10,7872.61,6507.75,1364.86,UPI,Anil
+ORD0533,04/01/2025,CUST224,Priya,29,Female,Hyderabad,Telangana,Desk,Furniture,6,859.3,15,4382.43,3699.35,683.08,Cash,Mohan
+ORD0534,10/08/2025,CUST213,Rahul,61,Female,Chennai,Tamil Nadu,Pen,Stationery,4,782.3,20,2503.36,1634.22,869.14,Debit Card,Anil
+ORD0535,16/10/2025,CUST225,Priya,46,Female,Chennai,Tamil Nadu,Headphones,Electronics,3,243.02,10,656.15,542.96,113.19,Debit Card,Mohan
+ORD0536,12/03/2025,CUST198,Aisha,19,Male,Hyderabad,Telangana,Laptop,Electronics,6,901.3,15,4596.63,3205.05,1391.58,Credit Card,Deepa
+ORD0537,25/11/2025,CUST117,Neha,62,Male,Mumbai,Maharashtra,Desk,Furniture,8,467.92,15,3181.86,1777.73,1404.13,Debit Card,Sunita
+ORD0538,13/01/2025,CUST179,Anaya,19,Female,Bengaluru,Karnataka,Chair,Furniture,8,1250.68,10,9004.9,6329.95,2674.95,Debit Card,Sunita
+ORD0539,17/06/2025,CUST057,Neha,43,Female,Mumbai,Maharashtra,Chair,Furniture,5,886.33,10,3988.49,2757.03,1231.46,UPI,Anil
+ORD0540,07/09/2025,CUST099,Sneha,63,Female,Delhi,Delhi,Headphones,Electronics,2,1256.24,5,2386.86,1434.39,952.47,UPI,Ramesh
+ORD0541,17/08/2025,CUST216,Ishaan,26,Female,Mumbai,Maharashtra,Desk,Furniture,8,1032.31,15,7019.71,5803.81,1215.9,Cash,Kiran
+ORD0542,28/02/2025,CUST179,Vivaan,53,Male,Delhi,Delhi,Phone,Electronics,5,1095.04,0,5475.2,3735.58,1739.62,UPI,Mohan
+ORD0543,14/05/2025,CUST288,Kavya,22,Female,Hyderabad,Telangana,Pen,Stationery,2,1036.66,10,1865.99,1084.95,781.04,Cash,Sunita
+ORD0544,22/07/2025,CUST277,Aisha,29,Female,Delhi,Delhi,Laptop,Electronics,1,1204.59,15,1023.9,639.59,384.31,Credit Card,Ramesh
+ORD0545,17/07/2025,CUST294,Karan,47,Male,Mumbai,Maharashtra,Headphones,Electronics,6,1453.04,0,8718.24,5186.28,3531.96,Net Banking,Kiran
+ORD0546,09/07/2025,CUST001,Meera,48,Female,Bengaluru,Karnataka,Headphones,Electronics,1,600.87,15,510.74,407.66,103.08,Net Banking,Deepa
+ORD0547,10/02/2025,CUST254,Karan,27,Female,Pune,Maharashtra,Pen,Stationery,5,615.71,10,2770.7,1736.57,1034.13,UPI,Sunita
+ORD0548,15/10/2025,CUST134,Priya,57,Female,Mumbai,Maharashtra,Pen,Stationery,5,950.46,0,4752.3,2686.51,2065.79,Cash,Deepa
+ORD0549,06/06/2025,CUST278,Nikhil,46,Female,Chennai,Tamil Nadu,Chair,Furniture,3,751.7,15,1916.84,1137.17,779.67,Net Banking,Deepa
+ORD0550,03/06/2025,CUST082,Karan,54,Female,Bengaluru,Karnataka,Desk,Furniture,3,1042.68,20,2502.43,1886.32,616.11,Cash,Sunita
+ORD0551,12/09/2025,CUST048,Rahul,60,Male,Pune,Maharashtra,Backpack,Accessories,1,510.37,20,408.3,244.67,163.63,Debit Card,Ramesh
+ORD0552,11/02/2025,CUST072,Aarav,22,Male,Delhi,Delhi,Notebook,Stationery,7,655.93,5,4361.93,3231.07,1130.86,Credit Card,Mohan
+ORD0553,29/11/2025,CUST111,Arjun,53,Male,Pune,Maharashtra,Laptop,Electronics,3,778.99,20,1869.58,1570.09,299.49,Net Banking,Sunita
+ORD0554,02/07/2025,CUST216,Riya,56,Female,Mumbai,Maharashtra,Phone,Electronics,5,823.75,5,3912.81,2712.44,1200.37,UPI,Ramesh
+ORD0555,25/08/2025,CUST257,Kavya,52,Male,Delhi,Delhi,Laptop,Electronics,8,156.97,10,1130.18,647.07,483.11,Net Banking,Sunita
+ORD0556,20/08/2025,CUST275,Diya,32,Female,Chennai,Tamil Nadu,Backpack,Accessories,6,600.34,20,2881.63,2097.04,784.59,UPI,Deepa
+ORD0557,01/07/2025,CUST038,Ishaan,54,Female,Hyderabad,Telangana,Pen,Stationery,1,1050.89,0,1050.89,800.27,250.62,Debit Card,Kiran
+ORD0558,24/11/2025,CUST039,Ishaan,46,Female,Bengaluru,Karnataka,Laptop,Electronics,4,577.34,10,2078.42,1586.28,492.14,Debit Card,Kiran
+ORD0559,13/02/2025,CUST267,Aisha,23,Male,Chennai,Tamil Nadu,Phone,Electronics,2,1291.91,10,2325.44,1347.77,977.67,Cash,Sunita
+ORD0560,16/08/2025,CUST269,Nikhil,39,Female,Bengaluru,Karnataka,Headphones,Electronics,2,1432.45,10,2578.41,2007.92,570.49,Credit Card,Deepa
+ORD0561,14/10/2025,CUST181,Meera,57,Female,Hyderabad,Telangana,Laptop,Electronics,1,1342.92,0,1342.92,1009.54,333.38,Credit Card,Deepa
+ORD0562,30/11/2025,CUST249,Arjun,53,Female,Delhi,Delhi,Chair,Furniture,4,376.15,5,1429.37,1186.14,243.23,Credit Card,Anil
+ORD0563,07/03/2025,CUST113,Ishaan,30,Male,Pune,Maharashtra,Phone,Electronics,8,1336.01,20,8550.46,5233.22,3317.24,UPI,Mohan
+ORD0564,15/05/2025,CUST083,Karan,24,Female,Chennai,Tamil Nadu,Chair,Furniture,3,1482.17,15,3779.53,2374.46,1405.07,Cash,Ramesh
+ORD0565,09/12/2025,CUST218,Meera,63,Male,Pune,Maharashtra,Pen,Stationery,3,60.86,5,173.45,123.09,50.36,UPI,Sunita
+ORD0566,09/09/2025,CUST273,Neha,55,Female,Pune,Maharashtra,Headphones,Electronics,3,1263.84,5,3601.94,2484.79,1117.15,Cash,Sunita
+ORD0567,17/12/2025,CUST215,Pooja,63,Female,Mumbai,Maharashtra,Laptop,Electronics,2,1445.46,10,2601.83,1908.54,693.29,Net Banking,Ramesh
+ORD0568,29/07/2025,CUST005,Aarav,37,Female,Hyderabad,Telangana,Backpack,Accessories,3,650.01,20,1560.02,1203.45,356.57,UPI,Sunita
+ORD0569,22/03/2025,CUST060,Meera,54,Female,Hyderabad,Telangana,Phone,Electronics,7,1033.74,5,6874.37,4828.32,2046.05,Net Banking,Anil
+ORD0570,09/02/2025,CUST173,Neha,61,Female,Pune,Maharashtra,Desk,Furniture,1,563.03,5,534.88,342.37,192.51,Credit Card,Anil
+ORD0571,03/09/2025,CUST197,Rohan,26,Male,Pune,Maharashtra,Pen,Stationery,5,386.85,5,1837.54,1171.76,665.78,Net Banking,Ramesh
+ORD0572,10/11/2025,CUST064,Aisha,45,Male,Pune,Maharashtra,Laptop,Electronics,8,99.54,15,676.87,381.41,295.46,Debit Card,Kiran
+ORD0573,09/11/2025,CUST145,Vivaan,27,Male,Pune,Maharashtra,Backpack,Accessories,8,979.67,20,6269.89,4468.95,1800.94,UPI,Mohan
+ORD0574,26/11/2025,CUST090,Riya,34,Male,Chennai,Tamil Nadu,Pen,Stationery,6,414.2,0,2485.2,1875.49,609.71,Debit Card,Mohan
+ORD0575,31/03/2025,CUST185,Sneha,19,Female,Chennai,Tamil Nadu,Notebook,Stationery,8,953.81,20,6104.38,4275.82,1828.56,Debit Card,Kiran
+ORD0576,01/07/2025,CUST102,Aditya,22,Male,Chennai,Tamil Nadu,Phone,Electronics,3,86.12,15,219.61,140.65,78.96,Credit Card,Deepa
+ORD0577,06/11/2025,CUST226,Ishaan,24,Male,Mumbai,Maharashtra,Headphones,Electronics,6,1426.07,10,7700.78,5761.28,1939.5,Credit Card,Deepa
+ORD0578,10/03/2025,CUST163,Aditya,39,Female,Bengaluru,Karnataka,Chair,Furniture,8,1258.84,0,10070.72,8176.7,1894.02,Debit Card,Anil
+ORD0579,21/11/2025,CUST209,Rahul,45,Female,Delhi,Delhi,Laptop,Electronics,4,899.78,10,3239.21,2659.66,579.55,Credit Card,Kiran
+ORD0580,17/04/2025,CUST246,Rohan,59,Female,Bengaluru,Karnataka,Chair,Furniture,4,624.84,10,2249.42,1832.99,416.43,Debit Card,Mohan
+ORD0581,15/12/2025,CUST190,Karan,37,Male,Mumbai,Maharashtra,Desk,Furniture,1,117.86,0,117.86,96.73,21.13,UPI,Mohan
+ORD0582,03/01/2025,CUST069,Varun,55,Male,Mumbai,Maharashtra,Backpack,Accessories,8,1027.13,15,6984.48,4034.26,2950.22,Debit Card,Deepa
+ORD0583,21/10/2025,CUST081,Anaya,65,Male,Bengaluru,Karnataka,Notebook,Stationery,3,583.74,10,1576.1,1228.71,347.39,Credit Card,Anil
+ORD0584,05/09/2025,CUST170,Diya,59,Female,Delhi,Delhi,Laptop,Electronics,8,435.11,0,3480.88,2394.63,1086.25,Debit Card,Ramesh
+ORD0585,13/06/2025,CUST254,Sneha,34,Female,Bengaluru,Karnataka,Phone,Electronics,7,897.66,20,5026.9,4036.37,990.53,Credit Card,Anil
+ORD0586,16/01/2025,CUST201,Vivaan,42,Male,Bengaluru,Karnataka,Headphones,Electronics,1,543.91,20,435.13,349.03,86.1,Credit Card,Ramesh
+ORD0587,04/05/2025,CUST194,Arjun,59,Female,Bengaluru,Karnataka,Backpack,Accessories,8,125.22,20,801.41,573.87,227.54,UPI,Ramesh
+ORD0588,12/03/2025,CUST151,Diya,50,Female,Chennai,Tamil Nadu,Backpack,Accessories,4,685.64,10,2468.3,1412.11,1056.19,Net Banking,Anil
+ORD0589,26/11/2025,CUST197,Aisha,24,Female,Pune,Maharashtra,Desk,Furniture,4,1493.88,0,5975.52,3587.54,2387.98,Cash,Anil
+ORD0590,25/11/2025,CUST099,Riya,57,Female,Pune,Maharashtra,Chair,Furniture,4,498.66,0,1994.64,1203.35,791.29,UPI,Anil
+ORD0591,21/01/2025,CUST284,Nikhil,38,Female,Chennai,Tamil Nadu,Phone,Electronics,5,1450.01,10,6525.05,4948.26,1576.79,Debit Card,Sunita
+ORD0592,06/05/2025,CUST087,Ishaan,60,Male,Mumbai,Maharashtra,Pen,Stationery,2,839.79,0,1679.58,1254.29,425.29,UPI,Ramesh
+ORD0593,27/07/2025,CUST159,Varun,23,Male,Hyderabad,Telangana,Pen,Stationery,1,228.29,5,216.88,160.12,56.76,Cash,Sunita
+ORD0594,05/04/2025,CUST176,Anaya,23,Female,Bengaluru,Karnataka,Chair,Furniture,3,1491.95,10,4028.27,3122.8,905.47,Debit Card,Sunita
+ORD0595,10/01/2025,CUST042,Rohan,58,Female,Bengaluru,Karnataka,Chair,Furniture,7,442.06,0,3094.42,2479.65,614.77,Credit Card,Kiran
+ORD0596,28/06/2025,CUST108,Riya,32,Male,Pune,Maharashtra,Desk,Furniture,2,689.27,0,1378.54,1082.69,295.85,Credit Card,Anil
+ORD0597,04/08/2025,CUST150,Kavya,38,Female,Bengaluru,Karnataka,Backpack,Accessories,5,840.74,0,4203.7,2681.8,1521.9,UPI,Sunita
+ORD0598,14/05/2025,CUST052,Aarav,19,Female,Delhi,Delhi,Headphones,Electronics,5,818.21,15,3477.39,2489.39,988,Credit Card,Anil
+ORD0599,23/06/2025,CUST151,Varun,34,Female,Pune,Maharashtra,Notebook,Stationery,4,1289.15,5,4898.77,3792.55,1106.22,Debit Card,Kiran
+ORD0600,08/05/2025,CUST042,Kavya,19,Female,Pune,Maharashtra,Pen,Stationery,2,216.32,0,432.64,266.27,166.37,Cash,Mohan
+ORD0601,18/10/2025,CUST123,Vivaan,48,Female,Delhi,Delhi,Chair,Furniture,3,1146.03,10,3094.28,1989.21,1105.07,Credit Card,Deepa
+ORD0602,14/05/2025,CUST079,Nikhil,47,Male,Pune,Maharashtra,Desk,Furniture,7,764.26,15,4547.35,2767.16,1780.19,Debit Card,Ramesh
+ORD0603,28/01/2025,CUST082,Aisha,41,Male,Pune,Maharashtra,Laptop,Electronics,6,1145.41,15,5841.59,4611.67,1229.92,UPI,Deepa
+ORD0604,08/12/2025,CUST205,Anaya,41,Female,Delhi,Delhi,Desk,Furniture,3,154.13,15,393.03,259.5,133.53,Net Banking,Deepa
+ORD0605,28/11/2025,CUST119,Nikhil,28,Male,Chennai,Tamil Nadu,Headphones,Electronics,8,1265.95,10,9114.84,6125.14,2989.7,Net Banking,Anil
+ORD0606,05/11/2025,CUST108,Aarav,47,Male,Pune,Maharashtra,Chair,Furniture,3,1175.82,5,3351.09,2288.97,1062.12,Credit Card,Sunita
+ORD0607,04/09/2025,CUST066,Kavya,33,Male,Chennai,Tamil Nadu,Headphones,Electronics,5,78.09,15,331.88,224.46,107.42,Debit Card,Kiran
+ORD0608,10/01/2025,CUST091,Priya,29,Male,Hyderabad,Telangana,Chair,Furniture,6,337.19,10,1820.83,1008.2,812.63,Cash,Mohan
+ORD0609,03/09/2025,CUST054,Rahul,48,Male,Delhi,Delhi,Pen,Stationery,6,184.95,20,887.76,625.83,261.93,Net Banking,Mohan
+ORD0610,08/10/2025,CUST136,Nikhil,45,Female,Chennai,Tamil Nadu,Pen,Stationery,5,253.92,15,1079.16,680.33,398.83,Credit Card,Anil
+ORD0611,10/03/2025,CUST065,Vivaan,21,Female,Chennai,Tamil Nadu,Headphones,Electronics,8,1264.39,5,9609.36,5523.47,4085.89,UPI,Sunita
+ORD0612,01/10/2025,CUST059,Kavya,48,Female,Hyderabad,Telangana,Desk,Furniture,7,978.05,15,5819.4,3850.12,1969.28,Net Banking,Ramesh
+ORD0613,07/12/2025,CUST241,Kavya,61,Male,Delhi,Delhi,Phone,Electronics,8,1342.19,5,10200.64,7429.09,2771.55,Credit Card,Mohan
+ORD0614,21/03/2025,CUST190,Varun,42,Male,Bengaluru,Karnataka,Chair,Furniture,3,1479.51,10,3994.68,2752.38,1242.3,Cash,Anil
+ORD0615,10/01/2025,CUST143,Sneha,55,Male,Mumbai,Maharashtra,Pen,Stationery,3,696.8,10,1881.36,1453.18,428.18,Debit Card,Anil
+ORD0616,15/10/2025,CUST084,Neha,41,Female,Pune,Maharashtra,Desk,Furniture,5,422.7,5,2007.82,1630.37,377.45,Debit Card,Kiran
+ORD0617,17/02/2025,CUST087,Aditya,39,Female,Pune,Maharashtra,Phone,Electronics,6,635.05,5,3619.78,2880.6,739.18,Credit Card,Sunita
+ORD0618,18/04/2025,CUST095,Pooja,19,Female,Hyderabad,Telangana,Desk,Furniture,8,721.35,20,4616.64,3514.75,1101.89,Debit Card,Sunita
+ORD0619,02/07/2025,CUST096,Varun,59,Male,Mumbai,Maharashtra,Headphones,Electronics,7,1376.78,20,7709.97,6532.33,1177.64,UPI,Sunita
+ORD0620,24/03/2025,CUST021,Sneha,49,Female,Delhi,Delhi,Notebook,Stationery,8,946.48,20,6057.47,3851.89,2205.58,Net Banking,Deepa
+ORD0621,27/02/2025,CUST211,Karan,64,Male,Delhi,Delhi,Laptop,Electronics,8,1041.61,0,8332.88,4924.97,3407.91,UPI,Anil
+ORD0622,25/02/2025,CUST177,Vivaan,40,Female,Pune,Maharashtra,Phone,Electronics,2,304.45,10,548.01,458.37,89.64,UPI,Anil
+ORD0623,10/06/2025,CUST253,Arjun,58,Female,Delhi,Delhi,Pen,Stationery,4,1158.99,10,4172.36,2618.1,1554.26,Credit Card,Anil
+ORD0624,19/04/2025,CUST219,Riya,43,Female,Bengaluru,Karnataka,Desk,Furniture,3,1161.67,5,3310.76,2079.61,1231.15,Net Banking,Kiran
+ORD0625,21/12/2025,CUST248,Rahul,52,Female,Mumbai,Maharashtra,Chair,Furniture,8,682.7,10,4915.44,3119.22,1796.22,Debit Card,Mohan
+ORD0626,05/02/2025,CUST199,Rohan,33,Female,Mumbai,Maharashtra,Pen,Stationery,1,525.44,15,446.62,250.38,196.24,Debit Card,Kiran
+ORD0627,03/01/2025,CUST225,Riya,50,Male,Hyderabad,Telangana,Desk,Furniture,6,1367.9,15,6976.29,5360.8,1615.49,Cash,Mohan
+ORD0628,19/06/2025,CUST036,Anaya,31,Male,Pune,Maharashtra,Desk,Furniture,8,20.75,5,157.7,97.02,60.68,Debit Card,Mohan
+ORD0629,28/10/2025,CUST032,Meera,21,Female,Hyderabad,Telangana,Desk,Furniture,5,463.84,0,2319.2,1955.85,363.35,Cash,Kiran
+ORD0630,07/07/2025,CUST046,Karan,59,Female,Delhi,Delhi,Backpack,Accessories,7,447.05,0,3129.35,2207.69,921.66,Credit Card,Kiran
+ORD0631,14/08/2025,CUST147,Riya,59,Female,Mumbai,Maharashtra,Notebook,Stationery,2,393.06,5,746.81,494.89,251.92,Cash,Deepa
+ORD0632,24/08/2025,CUST221,Ishaan,37,Female,Pune,Maharashtra,Backpack,Accessories,5,278.33,10,1252.48,758.33,494.15,Cash,Anil
+ORD0633,20/07/2025,CUST281,Ishaan,50,Female,Chennai,Tamil Nadu,Phone,Electronics,7,387.81,10,2443.2,1528.08,915.12,Debit Card,Ramesh
+ORD0634,22/10/2025,CUST117,Rohan,65,Male,Hyderabad,Telangana,Laptop,Electronics,6,804.22,20,3860.26,3046.07,814.19,Debit Card,Kiran
+ORD0635,13/03/2025,CUST095,Aisha,22,Male,Bengaluru,Karnataka,Laptop,Electronics,3,539.67,0,1619.01,1113.1,505.91,UPI,Ramesh
+ORD0636,13/06/2025,CUST209,Aisha,21,Female,Mumbai,Maharashtra,Backpack,Accessories,4,1042.59,10,3753.32,2191.34,1561.98,UPI,Deepa
+ORD0637,06/03/2025,CUST213,Nikhil,57,Male,Bengaluru,Karnataka,Phone,Electronics,5,1185.46,20,4741.84,2645.34,2096.5,Cash,Anil
+ORD0638,17/07/2025,CUST061,Nikhil,60,Male,Delhi,Delhi,Phone,Electronics,7,501.61,15,2984.58,1898.24,1086.34,Debit Card,Deepa
+ORD0639,16/01/2025,CUST216,Kavya,45,Female,Chennai,Tamil Nadu,Pen,Stationery,7,1309.05,20,7330.68,6142.44,1188.24,UPI,Kiran
+ORD0640,11/11/2025,CUST253,Ishaan,42,Female,Mumbai,Maharashtra,Laptop,Electronics,1,88.72,0,88.72,59.38,29.34,Net Banking,Anil
+ORD0641,03/11/2025,CUST029,Kavya,24,Female,Mumbai,Maharashtra,Chair,Furniture,4,565.31,5,2148.18,1626.62,521.56,Credit Card,Deepa
+ORD0642,19/08/2025,CUST040,Aarav,27,Female,Pune,Maharashtra,Desk,Furniture,6,86.19,20,413.71,304.02,109.69,UPI,Kiran
+ORD0643,23/03/2025,CUST142,Diya,20,Female,Chennai,Tamil Nadu,Chair,Furniture,7,464.43,20,2600.81,1606.59,994.22,UPI,Mohan
+ORD0644,27/09/2025,CUST063,Aisha,52,Female,Bengaluru,Karnataka,Laptop,Electronics,4,1264.59,15,4299.61,2902.63,1396.98,Credit Card,Kiran
+ORD0645,26/07/2025,CUST015,Rahul,20,Male,Bengaluru,Karnataka,Notebook,Stationery,4,448,0,1792,1335.45,456.55,Debit Card,Mohan
+ORD0646,06/08/2025,CUST123,Anaya,55,Male,Delhi,Delhi,Backpack,Accessories,7,1083.16,10,6823.91,4522.07,2301.84,UPI,Sunita
+ORD0647,05/01/2025,CUST296,Karan,24,Male,Delhi,Delhi,Chair,Furniture,4,373.68,20,1195.78,927.51,268.27,Cash,Mohan
+ORD0648,28/06/2025,CUST273,Meera,58,Female,Delhi,Delhi,Desk,Furniture,3,1201.66,20,2883.98,1632.92,1251.06,Cash,Mohan
+ORD0649,23/10/2025,CUST201,Nikhil,65,Male,Pune,Maharashtra,Chair,Furniture,2,1236.86,15,2102.66,1666.09,436.57,UPI,Deepa
+ORD0650,22/12/2025,CUST010,Neha,59,Male,Bengaluru,Karnataka,Pen,Stationery,3,40.13,20,96.31,62.15,34.16,Debit Card,Kiran
+ORD0651,06/08/2025,CUST290,Ishaan,50,Male,Delhi,Delhi,Notebook,Stationery,8,853.94,0,6831.52,4074.11,2757.41,Debit Card,Anil
+ORD0652,27/09/2025,CUST218,Riya,26,Female,Delhi,Delhi,Pen,Stationery,6,1053.31,0,6319.86,4302.59,2017.27,Net Banking,Kiran
+ORD0653,24/03/2025,CUST294,Nikhil,46,Female,Mumbai,Maharashtra,Desk,Furniture,6,105.34,10,568.84,333.48,235.36,Cash,Deepa
+ORD0654,18/11/2025,CUST056,Pooja,31,Female,Delhi,Delhi,Backpack,Accessories,1,1398.53,10,1258.68,695.84,562.84,Credit Card,Sunita
+ORD0655,07/08/2025,CUST049,Kavya,47,Male,Pune,Maharashtra,Chair,Furniture,3,17.74,10,47.9,33.9,14,Cash,Kiran
+ORD0656,28/01/2025,CUST139,Kavya,33,Female,Mumbai,Maharashtra,Backpack,Accessories,1,516.81,15,439.29,329.19,110.1,UPI,Ramesh
+ORD0657,04/09/2025,CUST112,Pooja,61,Female,Delhi,Delhi,Laptop,Electronics,5,1018,10,4581,3292.67,1288.33,Net Banking,Deepa
+ORD0658,15/04/2025,CUST067,Pooja,37,Female,Delhi,Delhi,Chair,Furniture,4,1334.64,15,4537.78,3437.76,1100.02,UPI,Sunita
+ORD0659,22/01/2025,CUST234,Arjun,21,Male,Bengaluru,Karnataka,Phone,Electronics,7,1269.23,10,7996.15,6391.81,1604.34,Net Banking,Ramesh
+ORD0660,07/09/2025,CUST215,Rahul,26,Male,Pune,Maharashtra,Backpack,Accessories,1,1318.55,15,1120.77,658.43,462.34,Net Banking,Mohan
+ORD0661,09/05/2025,CUST173,Aarav,59,Female,Chennai,Tamil Nadu,Backpack,Accessories,5,1123.29,15,4773.98,3366.35,1407.63,Net Banking,Mohan
+ORD0662,12/12/2025,CUST004,Vivaan,20,Male,Hyderabad,Telangana,Headphones,Electronics,6,1235.93,10,6674.02,4359.96,2314.06,Debit Card,Kiran
+ORD0663,09/03/2025,CUST266,Aditya,46,Male,Mumbai,Maharashtra,Notebook,Stationery,7,1455.91,20,8153.1,6564.35,1588.75,Debit Card,Mohan
+ORD0664,14/04/2025,CUST199,Sneha,46,Female,Hyderabad,Telangana,Laptop,Electronics,6,545.32,0,3271.92,2492.19,779.73,Credit Card,Mohan
+ORD0665,13/04/2025,CUST173,Diya,35,Female,Hyderabad,Telangana,Pen,Stationery,3,625.74,20,1501.78,951.19,550.59,Net Banking,Kiran
+ORD0666,03/06/2025,CUST094,Kavya,58,Male,Chennai,Tamil Nadu,Pen,Stationery,8,1007.63,10,7254.94,5329.57,1925.37,Net Banking,Deepa
+ORD0667,28/06/2025,CUST157,Pooja,65,Male,Bengaluru,Karnataka,Pen,Stationery,8,603.09,20,3859.78,2687.64,1172.14,Cash,Kiran
+ORD0668,16/12/2025,CUST070,Sneha,63,Female,Mumbai,Maharashtra,Notebook,Stationery,2,564.27,20,902.83,763.78,139.05,Debit Card,Anil
+ORD0669,22/08/2025,CUST190,Meera,62,Male,Pune,Maharashtra,Phone,Electronics,7,682.01,20,3819.26,2486.57,1332.69,Cash,Kiran
+ORD0670,04/01/2025,CUST273,Vivaan,24,Female,Pune,Maharashtra,Pen,Stationery,5,1431.45,15,6083.66,4395.64,1688.02,Cash,Kiran
+ORD0671,22/09/2025,CUST032,Arjun,42,Male,Mumbai,Maharashtra,Pen,Stationery,2,807,15,1371.9,1090.44,281.46,Debit Card,Deepa
+ORD0672,06/03/2025,CUST279,Priya,30,Male,Mumbai,Maharashtra,Notebook,Stationery,2,1221.42,15,2076.41,1382.26,694.15,Net Banking,Sunita
+ORD0673,21/12/2025,CUST127,Arjun,59,Female,Hyderabad,Telangana,Notebook,Stationery,6,789,20,3787.2,2983.5,803.7,Debit Card,Sunita
+ORD0674,16/07/2025,CUST048,Rahul,25,Female,Chennai,Tamil Nadu,Chair,Furniture,1,499.96,15,424.97,245.19,179.78,Cash,Sunita
+ORD0675,23/07/2025,CUST022,Priya,55,Female,Mumbai,Maharashtra,Pen,Stationery,5,504.16,15,2142.68,1249.72,892.96,Credit Card,Deepa
+ORD0676,23/01/2025,CUST005,Karan,63,Female,Hyderabad,Telangana,Laptop,Electronics,2,255.48,10,459.86,386.6,73.26,Net Banking,Ramesh
+ORD0677,19/10/2025,CUST094,Sneha,61,Female,Pune,Maharashtra,Phone,Electronics,2,936.95,0,1873.9,1482,391.9,Debit Card,Kiran
+ORD0678,05/09/2025,CUST001,Anaya,43,Female,Pune,Maharashtra,Laptop,Electronics,2,1023.72,10,1842.7,1296.59,546.11,Net Banking,Ramesh
+ORD0679,12/02/2025,CUST121,Aarav,50,Male,Mumbai,Maharashtra,Desk,Furniture,7,252.51,20,1414.06,1092.2,321.86,Credit Card,Ramesh
+ORD0680,25/03/2025,CUST251,Sneha,54,Female,Bengaluru,Karnataka,Desk,Furniture,2,528.14,5,1003.47,808.02,195.45,Credit Card,Kiran
+ORD0681,08/12/2025,CUST030,Diya,21,Male,Bengaluru,Karnataka,Phone,Electronics,5,549.15,10,2471.18,1791.49,679.69,Net Banking,Mohan
+ORD0682,07/04/2025,CUST175,Diya,34,Male,Hyderabad,Telangana,Phone,Electronics,5,1458.35,15,6197.99,5006.8,1191.19,Net Banking,Kiran
+ORD0683,01/03/2025,CUST217,Varun,24,Female,Bengaluru,Karnataka,Backpack,Accessories,1,227.56,5,216.18,131.54,84.64,Credit Card,Deepa
+ORD0684,07/03/2025,CUST169,Varun,27,Female,Mumbai,Maharashtra,Desk,Furniture,8,485.06,5,3686.46,2803.61,882.85,Debit Card,Mohan
+ORD0685,20/10/2025,CUST165,Karan,35,Male,Delhi,Delhi,Backpack,Accessories,5,607.95,10,2735.78,2272.3,463.48,Net Banking,Sunita
+ORD0686,03/09/2025,CUST062,Priya,43,Male,Bengaluru,Karnataka,Pen,Stationery,4,1095.14,5,4161.53,2589.83,1571.7,Net Banking,Anil
+ORD0687,15/08/2025,CUST020,Kavya,41,Female,Hyderabad,Telangana,Desk,Furniture,5,357.46,15,1519.2,855,664.2,Credit Card,Deepa
+ORD0688,04/10/2025,CUST234,Nikhil,37,Female,Mumbai,Maharashtra,Pen,Stationery,2,81.57,10,146.83,88.55,58.28,Cash,Kiran
+ORD0689,15/01/2025,CUST050,Anaya,41,Female,Delhi,Delhi,Laptop,Electronics,1,1275.47,20,1020.38,845.3,175.08,Debit Card,Sunita
+ORD0690,08/07/2025,CUST207,Varun,27,Male,Bengaluru,Karnataka,Desk,Furniture,1,349.86,15,297.38,239.21,58.17,Net Banking,Kiran
+ORD0691,02/05/2025,CUST039,Aarav,32,Female,Chennai,Tamil Nadu,Pen,Stationery,8,307.22,5,2334.87,1305.87,1029,Credit Card,Deepa
+ORD0692,08/07/2025,CUST107,Ishaan,42,Male,Chennai,Tamil Nadu,Laptop,Electronics,7,399.49,10,2516.79,1533.83,982.96,Cash,Mohan
+ORD0693,13/07/2025,CUST093,Meera,43,Male,Bengaluru,Karnataka,Pen,Stationery,2,25.27,20,40.43,30.96,9.47,Net Banking,Ramesh
+ORD0694,06/03/2025,CUST108,Riya,35,Female,Chennai,Tamil Nadu,Phone,Electronics,4,548.9,15,1866.26,1245.36,620.9,Credit Card,Deepa
+ORD0695,12/10/2025,CUST210,Meera,19,Female,Chennai,Tamil Nadu,Laptop,Electronics,5,593.86,20,2375.44,1791.9,583.54,UPI,Deepa
+ORD0696,02/02/2025,CUST025,Riya,18,Female,Hyderabad,Telangana,Notebook,Stationery,5,935.15,0,4675.75,3092.1,1583.65,Debit Card,Sunita
+ORD0697,08/05/2025,CUST162,Aditya,22,Female,Chennai,Tamil Nadu,Phone,Electronics,2,985.94,15,1676.1,1393.15,282.95,Cash,Ramesh
+ORD0698,05/09/2025,CUST245,Vivaan,32,Male,Bengaluru,Karnataka,Phone,Electronics,2,224.39,20,359.02,271.53,87.49,Cash,Kiran
+ORD0699,21/04/2025,CUST018,Rahul,22,Male,Delhi,Delhi,Notebook,Stationery,5,1292.04,15,5491.17,4107.93,1383.24,Cash,Sunita
+ORD0700,04/12/2025,CUST048,Ishaan,18,Male,Pune,Maharashtra,Phone,Electronics,5,981.06,5,4660.03,3438.7,1221.33,UPI,Mohan
+ORD0701,29/10/2025,CUST018,Karan,27,Male,Hyderabad,Telangana,Pen,Stationery,8,29.18,15,198.42,131.63,66.79,Net Banking,Kiran
+ORD0702,21/12/2025,CUST275,Neha,62,Female,Delhi,Delhi,Laptop,Electronics,5,1034.64,0,5173.2,4317.18,856.02,Net Banking,Ramesh
+ORD0703,04/04/2025,CUST068,Sneha,25,Female,Chennai,Tamil Nadu,Headphones,Electronics,7,1359.31,10,8563.65,4756.21,3807.44,Debit Card,Ramesh
+ORD0704,17/11/2025,CUST208,Riya,40,Male,Chennai,Tamil Nadu,Pen,Stationery,2,662.26,20,1059.62,744.5,315.12,Debit Card,Sunita
+ORD0705,04/02/2025,CUST265,Kavya,24,Male,Mumbai,Maharashtra,Phone,Electronics,8,451.89,20,2892.1,1623.99,1268.11,Net Banking,Sunita
+ORD0706,20/06/2025,CUST034,Kavya,39,Male,Bengaluru,Karnataka,Desk,Furniture,7,314.78,0,2203.46,1406.19,797.27,Credit Card,Sunita
+ORD0707,26/05/2025,CUST261,Neha,49,Male,Chennai,Tamil Nadu,Desk,Furniture,8,308.58,10,2221.78,1739.19,482.59,Credit Card,Deepa
+ORD0708,29/05/2025,CUST039,Aditya,49,Female,Chennai,Tamil Nadu,Phone,Electronics,2,1390.84,15,2364.43,1606.4,758.03,Credit Card,Sunita
+ORD0709,14/02/2025,CUST215,Aditya,41,Female,Chennai,Tamil Nadu,Headphones,Electronics,4,643.08,15,2186.47,1628.11,558.36,Debit Card,Mohan
+ORD0710,20/03/2025,CUST106,Priya,49,Female,Bengaluru,Karnataka,Backpack,Accessories,7,1471.49,15,8755.37,7093.7,1661.67,Debit Card,Kiran
+ORD0711,12/06/2025,CUST254,Diya,55,Male,Hyderabad,Telangana,Backpack,Accessories,1,444.88,10,400.39,317.87,82.52,Cash,Ramesh
+ORD0712,22/09/2025,CUST145,Diya,44,Female,Pune,Maharashtra,Laptop,Electronics,1,1022.19,15,868.86,561.87,306.99,Cash,Anil
+ORD0713,23/05/2025,CUST142,Riya,34,Male,Pune,Maharashtra,Pen,Stationery,3,1338.53,15,3413.25,2139.08,1274.17,Credit Card,Anil
+ORD0714,04/04/2025,CUST288,Anaya,55,Male,Pune,Maharashtra,Pen,Stationery,8,98.14,20,628.1,469.82,158.28,Debit Card,Deepa
+ORD0715,21/05/2025,CUST017,Varun,38,Female,Delhi,Delhi,Pen,Stationery,8,735.21,0,5881.68,4214.49,1667.19,Credit Card,Kiran
+ORD0716,03/03/2025,CUST259,Anaya,45,Male,Hyderabad,Telangana,Desk,Furniture,3,955.6,5,2723.46,2029.06,694.4,Cash,Deepa
+ORD0717,12/01/2025,CUST135,Nikhil,59,Male,Chennai,Tamil Nadu,Chair,Furniture,7,217.22,20,1216.43,686.06,530.37,Credit Card,Ramesh
+ORD0718,02/11/2025,CUST053,Aditya,50,Female,Delhi,Delhi,Pen,Stationery,2,501.16,0,1002.32,829.77,172.55,Debit Card,Deepa
+ORD0719,02/08/2025,CUST022,Rohan,26,Female,Hyderabad,Telangana,Notebook,Stationery,5,972.25,15,4132.06,2488.13,1643.93,Net Banking,Kiran
+ORD0720,03/07/2025,CUST201,Kavya,63,Male,Mumbai,Maharashtra,Laptop,Electronics,5,722.66,0,3613.3,2323.28,1290.02,UPI,Kiran
+ORD0721,04/06/2025,CUST285,Rahul,45,Female,Pune,Maharashtra,Notebook,Stationery,3,190.16,10,513.43,413.17,100.26,Cash,Mohan
+ORD0722,20/11/2025,CUST016,Karan,35,Female,Mumbai,Maharashtra,Laptop,Electronics,5,1110.88,10,4998.96,3621.83,1377.13,Net Banking,Sunita
+ORD0723,11/05/2025,CUST152,Meera,44,Female,Delhi,Delhi,Notebook,Stationery,8,644.2,5,4895.92,3009.79,1886.13,Cash,Anil
+ORD0724,05/12/2025,CUST228,Pooja,23,Female,Hyderabad,Telangana,Backpack,Accessories,5,1172.44,0,5862.2,4882.06,980.14,UPI,Sunita
+ORD0725,20/10/2025,CUST060,Kavya,34,Female,Pune,Maharashtra,Chair,Furniture,1,428.76,10,385.88,323.11,62.77,Cash,Kiran
+ORD0726,21/02/2025,CUST219,Karan,34,Male,Chennai,Tamil Nadu,Desk,Furniture,3,1336.23,15,3407.39,1942.37,1465.02,Debit Card,Deepa
+ORD0727,09/11/2025,CUST100,Rahul,25,Male,Pune,Maharashtra,Laptop,Electronics,7,1076.86,5,7161.12,4012.78,3148.34,UPI,Kiran
+ORD0728,05/05/2025,CUST057,Diya,29,Male,Chennai,Tamil Nadu,Laptop,Electronics,6,38.91,10,210.11,126.69,83.42,UPI,Deepa
+ORD0729,14/08/2025,CUST271,Karan,26,Female,Hyderabad,Telangana,Laptop,Electronics,2,1352.97,20,2164.75,1494.04,670.71,Net Banking,Kiran
+ORD0730,02/07/2025,CUST172,Priya,65,Male,Delhi,Delhi,Pen,Stationery,3,136.32,0,408.96,262.7,146.26,Net Banking,Kiran
+ORD0731,27/01/2025,CUST013,Rohan,54,Female,Hyderabad,Telangana,Chair,Furniture,2,958.84,20,1534.14,849.28,684.86,Net Banking,Mohan
+ORD0732,30/03/2025,CUST205,Rahul,33,Female,Pune,Maharashtra,Desk,Furniture,8,897.79,0,7182.32,5714.17,1468.15,Cash,Ramesh
+ORD0733,20/01/2025,CUST278,Rahul,55,Male,Pune,Maharashtra,Phone,Electronics,4,918.32,10,3305.95,2071.96,1233.99,Debit Card,Deepa
+ORD0734,02/06/2025,CUST166,Rohan,61,Female,Delhi,Delhi,Chair,Furniture,3,1290.45,15,3290.65,1939.85,1350.8,Debit Card,Deepa
+ORD0735,05/05/2025,CUST171,Anaya,53,Male,Pune,Maharashtra,Chair,Furniture,6,1133.19,10,6119.23,4442.99,1676.24,UPI,Anil
+ORD0736,29/09/2025,CUST107,Karan,28,Female,Mumbai,Maharashtra,Laptop,Electronics,8,256.27,0,2050.16,1402.69,647.47,Credit Card,Kiran
+ORD0737,15/10/2025,CUST043,Priya,32,Female,Mumbai,Maharashtra,Pen,Stationery,6,152.84,15,779.48,569.75,209.73,UPI,Deepa
+ORD0738,25/08/2025,CUST088,Rohan,51,Female,Chennai,Tamil Nadu,Pen,Stationery,3,1028.31,10,2776.44,2214.14,562.3,UPI,Sunita
+ORD0739,09/11/2025,CUST031,Meera,58,Female,Delhi,Delhi,Phone,Electronics,2,1266.26,5,2405.89,1943.11,462.78,Debit Card,Mohan
+ORD0740,19/10/2025,CUST123,Kavya,47,Female,Hyderabad,Telangana,Notebook,Stationery,3,280.75,10,758.02,523.39,234.63,Cash,Deepa
+ORD0741,27/04/2025,CUST194,Aisha,64,Female,Hyderabad,Telangana,Chair,Furniture,2,884.99,10,1592.98,891,701.98,UPI,Mohan
+ORD0742,01/07/2025,CUST080,Karan,42,Female,Pune,Maharashtra,Notebook,Stationery,1,1432.49,15,1217.62,750.84,466.78,Net Banking,Mohan
+ORD0743,18/01/2025,CUST241,Sneha,51,Male,Mumbai,Maharashtra,Notebook,Stationery,5,591.92,15,2515.66,1743.58,772.08,UPI,Sunita
+ORD0744,08/04/2025,CUST007,Priya,30,Female,Pune,Maharashtra,Notebook,Stationery,3,613.49,0,1840.47,1407.27,433.2,Debit Card,Sunita
+ORD0745,04/11/2025,CUST131,Varun,39,Female,Hyderabad,Telangana,Laptop,Electronics,3,1134.28,5,3232.7,2644.33,588.37,UPI,Kiran
+ORD0746,04/02/2025,CUST006,Varun,27,Male,Hyderabad,Telangana,Chair,Furniture,8,174.92,5,1329.39,1116.53,212.86,Cash,Sunita
+ORD0747,14/01/2025,CUST004,Priya,54,Female,Mumbai,Maharashtra,Chair,Furniture,1,920.87,0,920.87,705.25,215.62,Credit Card,Anil
+ORD0748,01/01/2025,CUST062,Diya,36,Male,Mumbai,Maharashtra,Headphones,Electronics,7,908.31,5,6040.26,3887.24,2153.02,Cash,Sunita
+ORD0749,05/11/2025,CUST186,Karan,32,Female,Mumbai,Maharashtra,Laptop,Electronics,6,298.23,20,1431.5,1054.8,376.7,UPI,Anil
+ORD0750,12/02/2025,CUST184,Aisha,48,Male,Pune,Maharashtra,Laptop,Electronics,5,229.86,10,1034.37,569.86,464.51,Cash,Sunita
+ORD0751,27/01/2025,CUST002,Ishaan,45,Male,Chennai,Tamil Nadu,Backpack,Accessories,6,1351.38,15,6892.04,4011.63,2880.41,Credit Card,Deepa
+ORD0752,24/08/2025,CUST182,Sneha,20,Male,Hyderabad,Telangana,Notebook,Stationery,5,978.88,10,4404.96,3350.83,1054.13,Net Banking,Ramesh
+ORD0753,14/01/2025,CUST024,Ishaan,18,Male,Pune,Maharashtra,Chair,Furniture,2,1083.96,0,2167.92,1341.43,826.49,Cash,Kiran
+ORD0754,08/09/2025,CUST155,Riya,18,Female,Hyderabad,Telangana,Pen,Stationery,5,406.01,15,1725.54,1301.72,423.82,Debit Card,Anil
+ORD0755,20/08/2025,CUST079,Meera,54,Male,Mumbai,Maharashtra,Notebook,Stationery,3,990.12,15,2524.81,1865.88,658.93,Cash,Anil
+ORD0756,10/04/2025,CUST065,Varun,30,Male,Bengaluru,Karnataka,Notebook,Stationery,2,883.89,0,1767.78,1038.24,729.54,Net Banking,Mohan
+ORD0757,10/05/2025,CUST050,Priya,47,Female,Mumbai,Maharashtra,Pen,Stationery,3,330.06,5,940.67,742.62,198.05,Debit Card,Sunita
+ORD0758,01/12/2025,CUST065,Rohan,57,Male,Pune,Maharashtra,Laptop,Electronics,4,418.95,5,1592.01,1270.79,321.22,Net Banking,Mohan
+ORD0759,18/11/2025,CUST198,Rohan,18,Male,Pune,Maharashtra,Pen,Stationery,3,141.74,20,340.18,241.18,99,Credit Card,Kiran
+ORD0760,29/04/2025,CUST164,Aisha,30,Male,Delhi,Delhi,Backpack,Accessories,7,1185.1,5,7880.91,5449.55,2431.36,Debit Card,Mohan
+ORD0761,04/01/2025,CUST235,Varun,57,Male,Chennai,Tamil Nadu,Backpack,Accessories,5,128.31,10,577.39,351.3,226.09,Net Banking,Ramesh
+ORD0762,08/03/2025,CUST298,Anaya,48,Male,Bengaluru,Karnataka,Backpack,Accessories,5,1049.45,15,4460.16,2654.42,1805.74,UPI,Ramesh
+ORD0763,20/03/2025,CUST259,Nikhil,61,Male,Bengaluru,Karnataka,Backpack,Accessories,7,138.1,15,821.69,532.69,289,UPI,Deepa
+ORD0764,04/03/2025,CUST110,Aisha,19,Female,Delhi,Delhi,Headphones,Electronics,5,841.77,15,3577.52,2882.89,694.63,Credit Card,Kiran
+ORD0765,17/05/2025,CUST063,Rahul,51,Female,Delhi,Delhi,Pen,Stationery,5,853.28,10,3839.76,3036.19,803.57,Debit Card,Kiran
+ORD0766,07/04/2025,CUST003,Neha,45,Female,Pune,Maharashtra,Notebook,Stationery,8,242.09,10,1743.05,1220.88,522.17,Debit Card,Mohan
+ORD0767,21/03/2025,CUST069,Pooja,29,Male,Mumbai,Maharashtra,Headphones,Electronics,5,793.61,20,3174.44,2269.16,905.28,Debit Card,Ramesh
+ORD0768,03/01/2025,CUST144,Meera,26,Male,Hyderabad,Telangana,Backpack,Accessories,4,432.3,15,1469.82,1037.75,432.07,Credit Card,Anil
+ORD0769,13/03/2025,CUST027,Varun,63,Female,Hyderabad,Telangana,Backpack,Accessories,7,989.29,20,5540.02,3542,1998.02,Cash,Mohan
+ORD0770,03/02/2025,CUST029,Aisha,47,Female,Chennai,Tamil Nadu,Desk,Furniture,6,73.69,20,353.71,265.76,87.95,Cash,Kiran
+ORD0771,07/02/2025,CUST193,Anaya,61,Male,Hyderabad,Telangana,Notebook,Stationery,6,1482.35,0,8894.1,6638.86,2255.24,Net Banking,Ramesh
+ORD0772,05/07/2025,CUST202,Meera,28,Male,Hyderabad,Telangana,Laptop,Electronics,2,38.89,15,66.11,51.44,14.67,Cash,Deepa
+ORD0773,10/04/2025,CUST179,Diya,44,Male,Bengaluru,Karnataka,Phone,Electronics,8,804.02,20,5145.73,3750.38,1395.35,Credit Card,Ramesh
+ORD0774,18/06/2025,CUST126,Aisha,33,Female,Hyderabad,Telangana,Pen,Stationery,3,1285.08,0,3855.24,2800.72,1054.52,UPI,Ramesh
+ORD0775,26/08/2025,CUST027,Aditya,21,Female,Delhi,Delhi,Laptop,Electronics,8,1375.23,5,10451.75,7585.68,2866.07,UPI,Kiran
+ORD0776,04/10/2025,CUST168,Pooja,52,Female,Bengaluru,Karnataka,Laptop,Electronics,5,809.67,0,4048.35,2282.21,1766.14,Net Banking,Anil
+ORD0777,11/10/2025,CUST154,Meera,51,Male,Chennai,Tamil Nadu,Notebook,Stationery,1,1239.02,5,1177.07,733.1,443.97,Net Banking,Anil
+ORD0778,26/09/2025,CUST207,Nikhil,33,Male,Pune,Maharashtra,Backpack,Accessories,4,769.94,15,2617.8,2196.05,421.75,Cash,Ramesh
+ORD0779,07/11/2025,CUST159,Pooja,42,Female,Pune,Maharashtra,Laptop,Electronics,8,370.77,15,2521.24,1710.44,810.8,Debit Card,Sunita
+ORD0780,21/06/2025,CUST276,Aisha,38,Male,Pune,Maharashtra,Laptop,Electronics,2,529.04,10,952.27,721.28,230.99,Debit Card,Deepa
+ORD0781,10/08/2025,CUST021,Nikhil,58,Male,Delhi,Delhi,Backpack,Accessories,7,566.36,15,3369.84,2776.26,593.58,UPI,Mohan
+ORD0782,31/07/2025,CUST148,Varun,36,Female,Hyderabad,Telangana,Laptop,Electronics,5,1497.54,20,5990.16,4623.64,1366.52,Credit Card,Ramesh
+ORD0783,13/05/2025,CUST053,Kavya,27,Female,Bengaluru,Karnataka,Phone,Electronics,7,134.74,15,801.7,681.04,120.66,UPI,Anil
+ORD0784,11/04/2025,CUST049,Aarav,18,Female,Delhi,Delhi,Desk,Furniture,4,144.15,0,576.6,450.73,125.87,Cash,Anil
+ORD0785,28/11/2025,CUST043,Priya,53,Female,Chennai,Tamil Nadu,Pen,Stationery,2,358.6,20,573.76,335.49,238.27,UPI,Kiran
+ORD0786,11/05/2025,CUST280,Rohan,21,Male,Mumbai,Maharashtra,Notebook,Stationery,3,268.43,5,765.03,614.5,150.53,UPI,Ramesh
+ORD0787,19/05/2025,CUST168,Rohan,31,Male,Chennai,Tamil Nadu,Notebook,Stationery,1,856.84,20,685.47,394.22,291.25,Credit Card,Ramesh
+ORD0788,05/11/2025,CUST130,Sneha,59,Male,Bengaluru,Karnataka,Desk,Furniture,4,497.23,10,1790.03,1074.24,715.79,Cash,Anil
+ORD0789,17/02/2025,CUST058,Diya,23,Female,Chennai,Tamil Nadu,Pen,Stationery,4,623.73,20,1995.94,1392.62,603.32,Cash,Ramesh
+ORD0790,06/05/2025,CUST030,Arjun,21,Male,Bengaluru,Karnataka,Phone,Electronics,7,624.59,5,4153.52,2285.73,1867.79,Credit Card,Kiran
+ORD0791,17/10/2025,CUST283,Aarav,35,Male,Chennai,Tamil Nadu,Laptop,Electronics,2,971.35,5,1845.57,1409.5,436.07,Debit Card,Deepa
+ORD0792,11/09/2025,CUST294,Aarav,20,Female,Delhi,Delhi,Desk,Furniture,1,637.81,5,605.92,356.46,249.46,UPI,Sunita
+ORD0793,01/10/2025,CUST114,Vivaan,36,Male,Mumbai,Maharashtra,Laptop,Electronics,3,1117.86,10,3018.22,1702.08,1316.14,UPI,Deepa
+ORD0794,25/03/2025,CUST148,Aisha,53,Female,Mumbai,Maharashtra,Laptop,Electronics,8,185.82,5,1412.23,1055.42,356.81,Cash,Sunita
+ORD0795,18/09/2025,CUST096,Rohan,25,Male,Hyderabad,Telangana,Headphones,Electronics,8,504.44,10,3631.97,2021.15,1610.82,Net Banking,Sunita
+ORD0796,09/02/2025,CUST204,Arjun,33,Female,Delhi,Delhi,Headphones,Electronics,5,621.79,20,2487.16,1558.83,928.33,Net Banking,Kiran
+ORD0797,28/01/2025,CUST054,Aditya,20,Male,Bengaluru,Karnataka,Pen,Stationery,6,1192.19,15,6080.17,4493.12,1587.05,Cash,Deepa
+ORD0798,04/10/2025,CUST270,Sneha,19,Female,Bengaluru,Karnataka,Headphones,Electronics,3,117.29,10,316.68,269.13,47.55,Cash,Ramesh
+ORD0799,26/03/2025,CUST277,Rahul,21,Female,Mumbai,Maharashtra,Backpack,Accessories,2,359.52,10,647.14,546.38,100.76,UPI,Kiran
+ORD0800,20/02/2025,CUST162,Varun,65,Male,Chennai,Tamil Nadu,Backpack,Accessories,6,107.36,20,515.33,417.59,97.74,Debit Card,Mohan
+ORD0801,29/12/2025,CUST075,Pooja,34,Female,Mumbai,Maharashtra,Notebook,Stationery,6,58.7,0,352.2,267.88,84.32,Cash,Sunita
+ORD0802,11/04/2025,CUST278,Neha,21,Male,Delhi,Delhi,Headphones,Electronics,4,118.97,20,380.7,243.02,137.68,Credit Card,Sunita
+ORD0803,06/06/2025,CUST230,Arjun,45,Male,Mumbai,Maharashtra,Desk,Furniture,8,413.57,0,3308.56,2048.24,1260.32,UPI,Deepa
+ORD0804,18/02/2025,CUST142,Sneha,28,Male,Mumbai,Maharashtra,Notebook,Stationery,2,339.14,20,542.62,350.23,192.39,Credit Card,Kiran
+ORD0805,25/10/2025,CUST059,Neha,24,Female,Chennai,Tamil Nadu,Backpack,Accessories,1,1202.65,20,962.12,687.38,274.74,UPI,Anil
+ORD0806,10/03/2025,CUST006,Arjun,22,Female,Chennai,Tamil Nadu,Laptop,Electronics,2,953.17,0,1906.34,1209.49,696.85,UPI,Deepa
+ORD0807,31/01/2025,CUST251,Varun,19,Male,Bengaluru,Karnataka,Chair,Furniture,2,616.38,20,986.21,836.94,149.27,UPI,Mohan
+ORD0808,02/05/2025,CUST165,Meera,24,Female,Mumbai,Maharashtra,Desk,Furniture,8,1278.82,20,8184.45,5611.29,2573.16,UPI,Deepa
+ORD0809,30/05/2025,CUST292,Karan,35,Female,Hyderabad,Telangana,Pen,Stationery,5,468.47,15,1991,1301.46,689.54,Cash,Ramesh
+ORD0810,11/10/2025,CUST155,Pooja,42,Male,Chennai,Tamil Nadu,Chair,Furniture,8,423.41,5,3217.92,2511.85,706.07,Net Banking,Mohan
+ORD0811,17/03/2025,CUST120,Diya,22,Female,Bengaluru,Karnataka,Phone,Electronics,6,847.45,15,4322,3509.21,812.79,Credit Card,Sunita
+ORD0812,21/07/2025,CUST240,Vivaan,43,Female,Mumbai,Maharashtra,Phone,Electronics,3,463.59,5,1321.23,1036.67,284.56,Net Banking,Deepa
+ORD0813,30/05/2025,CUST300,Aisha,19,Male,Chennai,Tamil Nadu,Backpack,Accessories,7,105.04,5,698.52,567.41,131.11,UPI,Kiran
+ORD0814,28/08/2025,CUST024,Aarav,46,Male,Chennai,Tamil Nadu,Pen,Stationery,3,497.96,10,1344.49,867.31,477.18,Net Banking,Anil
+ORD0815,05/10/2025,CUST151,Rohan,62,Female,Chennai,Tamil Nadu,Chair,Furniture,6,921.07,5,5250.1,3871.89,1378.21,Cash,Sunita
+ORD0816,11/08/2025,CUST041,Diya,37,Male,Pune,Maharashtra,Chair,Furniture,3,1104.33,0,3312.99,2535.02,777.97,Cash,Kiran
+ORD0817,23/11/2025,CUST076,Sneha,43,Male,Chennai,Tamil Nadu,Chair,Furniture,6,1407.35,10,7599.69,4892.62,2707.07,Credit Card,Mohan
+ORD0818,17/04/2025,CUST297,Kavya,48,Female,Mumbai,Maharashtra,Headphones,Electronics,7,543.25,5,3612.61,2876.94,735.67,Credit Card,Kiran
+ORD0819,17/12/2025,CUST262,Rohan,62,Male,Hyderabad,Telangana,Phone,Electronics,1,179.48,0,179.48,148.12,31.36,Credit Card,Kiran
+ORD0820,22/11/2025,CUST151,Ishaan,53,Female,Hyderabad,Telangana,Headphones,Electronics,1,506.53,0,506.53,296.07,210.46,Cash,Deepa
+ORD0821,29/12/2025,CUST182,Priya,47,Female,Mumbai,Maharashtra,Laptop,Electronics,7,94.8,0,663.6,431.68,231.92,Debit Card,Ramesh
+ORD0822,10/01/2025,CUST297,Nikhil,18,Male,Mumbai,Maharashtra,Phone,Electronics,5,1046.06,20,4184.24,3153.86,1030.38,Net Banking,Ramesh
+ORD0823,03/11/2025,CUST203,Riya,50,Female,Pune,Maharashtra,Headphones,Electronics,8,1094.08,0,8752.64,6290,2462.64,UPI,Deepa
+ORD0824,09/08/2025,CUST274,Karan,60,Male,Chennai,Tamil Nadu,Desk,Furniture,4,1200.09,10,4320.32,3587.33,732.99,Cash,Anil
+ORD0825,10/01/2025,CUST300,Kavya,50,Female,Pune,Maharashtra,Phone,Electronics,3,314.01,0,942.03,798.88,143.15,UPI,Kiran
+ORD0826,07/06/2025,CUST158,Riya,36,Female,Pune,Maharashtra,Desk,Furniture,3,1484.37,15,3785.14,2843.71,941.43,Cash,Anil
+ORD0827,28/06/2025,CUST085,Aarav,35,Male,Hyderabad,Telangana,Pen,Stationery,4,322.78,5,1226.56,984.24,242.32,Cash,Anil
+ORD0828,21/11/2025,CUST189,Sneha,39,Female,Bengaluru,Karnataka,Pen,Stationery,5,1485.49,0,7427.45,6175.78,1251.67,Cash,Anil
+ORD0829,12/11/2025,CUST079,Varun,40,Female,Bengaluru,Karnataka,Phone,Electronics,3,169.61,0,508.83,338.79,170.04,Debit Card,Anil
+ORD0830,17/05/2025,CUST194,Aditya,46,Female,Chennai,Tamil Nadu,Backpack,Accessories,6,400.2,20,1920.96,1488.33,432.63,Net Banking,Mohan
+ORD0831,10/11/2025,CUST022,Riya,42,Female,Bengaluru,Karnataka,Phone,Electronics,5,1340.23,5,6366.09,4582.67,1783.42,Net Banking,Mohan
+ORD0832,18/05/2025,CUST164,Arjun,44,Female,Hyderabad,Telangana,Notebook,Stationery,8,190.87,0,1526.96,850.18,676.78,Net Banking,Sunita
+ORD0833,17/08/2025,CUST222,Ishaan,18,Female,Hyderabad,Telangana,Notebook,Stationery,3,851.57,20,2043.77,1519.05,524.72,Credit Card,Mohan
+ORD0834,09/05/2025,CUST002,Meera,22,Male,Pune,Maharashtra,Notebook,Stationery,3,666.85,10,1800.5,1343.67,456.83,Cash,Ramesh
+ORD0835,28/04/2025,CUST263,Vivaan,56,Male,Delhi,Delhi,Backpack,Accessories,3,39.06,15,99.6,59.05,40.55,UPI,Deepa
+ORD0836,12/10/2025,CUST132,Varun,35,Female,Bengaluru,Karnataka,Backpack,Accessories,7,1112.42,20,6229.55,4510.31,1719.24,Credit Card,Mohan
+ORD0837,25/08/2025,CUST071,Nikhil,41,Female,Delhi,Delhi,Backpack,Accessories,5,956.33,5,4542.57,2728.86,1813.71,Debit Card,Kiran
+ORD0838,19/06/2025,CUST229,Nikhil,48,Male,Bengaluru,Karnataka,Headphones,Electronics,8,872.91,5,6634.12,4988.46,1645.66,UPI,Mohan
+ORD0839,29/05/2025,CUST100,Ishaan,44,Female,Chennai,Tamil Nadu,Laptop,Electronics,2,125.03,15,212.55,173.73,38.82,UPI,Anil
+ORD0840,30/12/2025,CUST123,Aarav,61,Male,Delhi,Delhi,Notebook,Stationery,1,587.1,20,469.68,343.27,126.41,Debit Card,Mohan
+ORD0841,13/05/2025,CUST127,Sneha,26,Female,Bengaluru,Karnataka,Backpack,Accessories,7,164.49,5,1093.86,742.65,351.21,Credit Card,Deepa
+ORD0842,19/02/2025,CUST126,Aditya,63,Female,Bengaluru,Karnataka,Laptop,Electronics,6,546.19,0,3277.14,2453.95,823.19,Net Banking,Kiran
+ORD0843,07/04/2025,CUST129,Riya,26,Female,Delhi,Delhi,Desk,Furniture,5,340.21,10,1530.94,932.5,598.44,Net Banking,Anil
+ORD0844,12/04/2025,CUST081,Varun,27,Female,Mumbai,Maharashtra,Backpack,Accessories,3,539.52,15,1375.78,1059.45,316.33,UPI,Anil
+ORD0845,17/04/2025,CUST018,Ishaan,44,Female,Hyderabad,Telangana,Laptop,Electronics,7,531.42,0,3719.94,2387.72,1332.22,Debit Card,Deepa
+ORD0846,15/09/2025,CUST198,Karan,45,Female,Mumbai,Maharashtra,Laptop,Electronics,4,509.3,10,1833.48,1540.49,292.99,Debit Card,Ramesh
+ORD0847,08/12/2025,CUST202,Priya,63,Male,Pune,Maharashtra,Notebook,Stationery,1,1488.29,10,1339.46,1122.98,216.48,Cash,Kiran
+ORD0848,05/04/2025,CUST232,Kavya,27,Female,Delhi,Delhi,Notebook,Stationery,6,1049.67,0,6298.02,4631.87,1666.15,Debit Card,Mohan
+ORD0849,24/04/2025,CUST228,Rahul,20,Male,Bengaluru,Karnataka,Chair,Furniture,7,1326.11,5,8818.63,5231.14,3587.49,UPI,Ramesh
+ORD0850,23/10/2025,CUST193,Varun,60,Male,Delhi,Delhi,Notebook,Stationery,2,1343.76,15,2284.39,1527.23,757.16,Cash,Deepa
+ORD0851,16/10/2025,CUST044,Vivaan,59,Female,Pune,Maharashtra,Notebook,Stationery,3,498.85,0,1496.55,1081.33,415.22,Net Banking,Ramesh
+ORD0852,14/04/2025,CUST288,Kavya,53,Female,Pune,Maharashtra,Desk,Furniture,8,1395.22,0,11161.76,6634.78,4526.98,Debit Card,Mohan
+ORD0853,27/11/2025,CUST100,Priya,51,Female,Delhi,Delhi,Notebook,Stationery,1,1139.94,5,1082.94,667.47,415.47,Debit Card,Kiran
+ORD0854,12/02/2025,CUST066,Priya,60,Male,Delhi,Delhi,Notebook,Stationery,8,1100.34,20,7042.18,5835.62,1206.56,Cash,Mohan
+ORD0855,16/10/2025,CUST259,Kavya,50,Female,Pune,Maharashtra,Headphones,Electronics,1,1081.58,0,1081.58,877.81,203.77,Credit Card,Kiran
+ORD0856,02/09/2025,CUST050,Karan,33,Female,Pune,Maharashtra,Notebook,Stationery,4,707.8,0,2831.2,1790.46,1040.74,UPI,Anil
+ORD0857,15/03/2025,CUST252,Ishaan,44,Female,Hyderabad,Telangana,Notebook,Stationery,8,533.46,0,4267.68,3381.42,886.26,UPI,Mohan
+ORD0858,18/05/2025,CUST282,Pooja,31,Female,Mumbai,Maharashtra,Headphones,Electronics,5,346.52,0,1732.6,1198.32,534.28,Debit Card,Anil
+ORD0859,01/02/2025,CUST198,Karan,21,Male,Chennai,Tamil Nadu,Backpack,Accessories,7,269.64,0,1887.48,1258.17,629.31,Net Banking,Anil
+ORD0860,23/10/2025,CUST124,Arjun,40,Male,Mumbai,Maharashtra,Backpack,Accessories,8,436.02,5,3313.75,2226.49,1087.26,Debit Card,Ramesh
+ORD0861,26/05/2025,CUST141,Karan,63,Male,Delhi,Delhi,Notebook,Stationery,7,1323.94,5,8804.2,6908.39,1895.81,Debit Card,Anil
+ORD0862,09/06/2025,CUST058,Aarav,20,Male,Delhi,Delhi,Backpack,Accessories,1,999.66,20,799.73,644.95,154.78,Net Banking,Deepa
+ORD0863,31/01/2025,CUST033,Ishaan,26,Female,Hyderabad,Telangana,Laptop,Electronics,3,774.62,5,2207.67,1630.39,577.28,Debit Card,Kiran
+ORD0864,29/07/2025,CUST250,Kavya,63,Male,Bengaluru,Karnataka,Pen,Stationery,5,1205.46,15,5123.2,3346.69,1776.51,Debit Card,Kiran
+ORD0865,01/08/2025,CUST182,Rahul,53,Female,Delhi,Delhi,Chair,Furniture,1,1150.64,20,920.51,704.46,216.05,Credit Card,Sunita
+ORD0866,27/12/2025,CUST224,Priya,28,Female,Bengaluru,Karnataka,Laptop,Electronics,7,44.25,5,294.26,174.37,119.89,Debit Card,Deepa
+ORD0867,14/06/2025,CUST221,Aarav,52,Male,Mumbai,Maharashtra,Notebook,Stationery,2,326.71,0,653.42,536.39,117.03,UPI,Ramesh
+ORD0868,29/03/2025,CUST067,Pooja,18,Female,Bengaluru,Karnataka,Chair,Furniture,8,1225.75,15,8335.1,5833.04,2502.06,Debit Card,Kiran
+ORD0869,26/11/2025,CUST189,Neha,43,Male,Mumbai,Maharashtra,Phone,Electronics,2,1100.51,20,1760.82,1459.23,301.59,UPI,Ramesh
+ORD0870,15/04/2025,CUST269,Aarav,51,Male,Bengaluru,Karnataka,Desk,Furniture,7,398.9,0,2792.3,2109.17,683.13,UPI,Mohan
+ORD0871,18/01/2025,CUST093,Diya,63,Female,Mumbai,Maharashtra,Backpack,Accessories,1,1158.67,5,1100.74,787.43,313.31,Debit Card,Sunita
+ORD0872,18/09/2025,CUST260,Ishaan,35,Female,Chennai,Tamil Nadu,Laptop,Electronics,8,692.32,10,4984.7,2849.76,2134.94,Credit Card,Sunita
+ORD0873,25/09/2025,CUST293,Neha,63,Male,Chennai,Tamil Nadu,Desk,Furniture,6,1022.49,20,4907.95,2790.88,2117.07,Cash,Sunita
+ORD0874,05/09/2025,CUST221,Aarav,38,Female,Mumbai,Maharashtra,Backpack,Accessories,1,309.4,0,309.4,257.14,52.26,Cash,Ramesh
+ORD0875,23/10/2025,CUST004,Aarav,52,Female,Mumbai,Maharashtra,Notebook,Stationery,7,1106.97,5,7361.35,4781.39,2579.96,Net Banking,Deepa
+ORD0876,19/07/2025,CUST210,Karan,30,Female,Delhi,Delhi,Backpack,Accessories,6,1040.4,10,5618.16,4149.48,1468.68,UPI,Anil
+ORD0877,24/10/2025,CUST194,Priya,49,Male,Pune,Maharashtra,Pen,Stationery,5,574.78,15,2442.81,1454.33,988.48,Net Banking,Ramesh
+ORD0878,11/12/2025,CUST093,Aarav,45,Male,Chennai,Tamil Nadu,Laptop,Electronics,8,1087.84,10,7832.45,6472.22,1360.23,UPI,Mohan
+ORD0879,30/11/2025,CUST283,Riya,60,Female,Mumbai,Maharashtra,Chair,Furniture,6,1222.56,0,7335.36,6175.33,1160.03,Credit Card,Anil
+ORD0880,22/04/2025,CUST100,Aisha,61,Male,Pune,Maharashtra,Laptop,Electronics,2,541.8,5,1029.42,785.25,244.17,UPI,Sunita
+ORD0881,24/07/2025,CUST141,Rahul,65,Male,Mumbai,Maharashtra,Chair,Furniture,7,1264.39,15,7523.12,6080.08,1443.04,Net Banking,Mohan
+ORD0882,28/02/2025,CUST287,Pooja,39,Male,Hyderabad,Telangana,Laptop,Electronics,3,1020.85,15,2603.17,2162.69,440.48,Cash,Ramesh
+ORD0883,21/03/2025,CUST261,Aisha,24,Female,Hyderabad,Telangana,Backpack,Accessories,2,1162.95,10,2093.31,1608.6,484.71,Credit Card,Mohan
+ORD0884,04/12/2025,CUST265,Diya,49,Female,Delhi,Delhi,Headphones,Electronics,3,67.14,20,161.14,110.08,51.06,Net Banking,Kiran
+ORD0885,04/07/2025,CUST275,Priya,30,Female,Mumbai,Maharashtra,Backpack,Accessories,4,1114.75,20,3567.2,2907.99,659.21,Net Banking,Sunita
+ORD0886,20/07/2025,CUST171,Varun,26,Male,Pune,Maharashtra,Desk,Furniture,4,908.47,15,3088.8,1975.42,1113.38,Net Banking,Ramesh
+ORD0887,06/02/2025,CUST006,Karan,65,Male,Mumbai,Maharashtra,Backpack,Accessories,2,1089.04,20,1742.46,1203.13,539.33,Net Banking,Anil
+ORD0888,02/03/2025,CUST269,Arjun,40,Female,Mumbai,Maharashtra,Laptop,Electronics,3,770.79,0,2312.37,1361.35,951.02,Credit Card,Kiran
+ORD0889,20/06/2025,CUST278,Varun,42,Male,Mumbai,Maharashtra,Headphones,Electronics,3,86.02,10,232.25,176.56,55.69,Credit Card,Ramesh
+ORD0890,16/07/2025,CUST039,Kavya,59,Male,Mumbai,Maharashtra,Desk,Furniture,4,553.43,5,2103.03,1720.17,382.86,Net Banking,Deepa
+ORD0891,10/09/2025,CUST149,Arjun,45,Male,Bengaluru,Karnataka,Notebook,Stationery,1,153.7,0,153.7,113.92,39.78,Credit Card,Mohan
+ORD0892,02/02/2025,CUST065,Aditya,60,Male,Mumbai,Maharashtra,Phone,Electronics,2,1128.82,0,2257.64,1587.79,669.85,Cash,Anil
+ORD0893,29/07/2025,CUST051,Arjun,57,Male,Chennai,Tamil Nadu,Laptop,Electronics,5,1321.63,10,5947.34,5034.96,912.38,Net Banking,Ramesh
+ORD0894,15/03/2025,CUST032,Meera,35,Male,Delhi,Delhi,Backpack,Accessories,6,1405.82,20,6747.94,5500.58,1247.36,Credit Card,Kiran
+ORD0895,08/05/2025,CUST072,Kavya,65,Male,Delhi,Delhi,Chair,Furniture,6,1294.88,0,7769.28,6546.75,1222.53,Cash,Mohan
+ORD0896,11/10/2025,CUST040,Kavya,48,Male,Pune,Maharashtra,Notebook,Stationery,5,1258.15,20,5032.6,3656.54,1376.06,Credit Card,Deepa
+ORD0897,11/05/2025,CUST163,Aarav,34,Male,Mumbai,Maharashtra,Pen,Stationery,5,70.69,15,300.43,190.16,110.27,Credit Card,Anil
+ORD0898,04/04/2025,CUST031,Riya,41,Female,Pune,Maharashtra,Backpack,Accessories,6,284.46,0,1706.76,1417.21,289.55,UPI,Ramesh
+ORD0899,20/12/2025,CUST233,Pooja,22,Male,Bengaluru,Karnataka,Pen,Stationery,6,1092.35,15,5570.98,4707.83,863.15,UPI,Sunita
+ORD0900,01/09/2025,CUST201,Nikhil,39,Male,Pune,Maharashtra,Pen,Stationery,8,1076.99,15,7323.53,5412.97,1910.56,Debit Card,Ramesh
+ORD0901,17/04/2025,CUST247,Vivaan,23,Female,Mumbai,Maharashtra,Notebook,Stationery,4,97.1,5,368.98,288.67,80.31,UPI,Anil
+ORD0902,22/09/2025,CUST239,Meera,57,Female,Hyderabad,Telangana,Backpack,Accessories,7,1277.48,5,8495.24,5388.74,3106.5,Cash,Anil
+ORD0903,19/10/2025,CUST142,Pooja,37,Male,Bengaluru,Karnataka,Headphones,Electronics,7,848.1,0,5936.7,3784.74,2151.96,Debit Card,Sunita
+ORD0904,12/07/2025,CUST207,Aisha,25,Female,Hyderabad,Telangana,Phone,Electronics,2,107.96,15,183.53,139.15,44.38,Debit Card,Mohan
+ORD0905,04/04/2025,CUST235,Vivaan,31,Female,Hyderabad,Telangana,Phone,Electronics,6,513.19,0,3079.14,1729.81,1349.33,Cash,Sunita
+ORD0906,21/08/2025,CUST167,Aditya,35,Female,Pune,Maharashtra,Headphones,Electronics,4,966.88,5,3674.14,2162.61,1511.53,Net Banking,Anil
+ORD0907,18/11/2025,CUST230,Vivaan,18,Male,Mumbai,Maharashtra,Phone,Electronics,2,358.65,5,681.43,498.02,183.41,Cash,Deepa
+ORD0908,29/07/2025,CUST264,Neha,58,Male,Bengaluru,Karnataka,Phone,Electronics,2,30.33,15,51.56,35.46,16.1,Net Banking,Ramesh
+ORD0909,03/01/2025,CUST045,Varun,65,Female,Delhi,Delhi,Laptop,Electronics,1,996.31,15,846.86,593.82,253.04,Debit Card,Anil
+ORD0910,08/08/2025,CUST214,Sneha,60,Male,Mumbai,Maharashtra,Laptop,Electronics,1,439.99,0,439.99,281.81,158.18,UPI,Deepa
+ORD0911,16/04/2025,CUST082,Ishaan,51,Male,Mumbai,Maharashtra,Laptop,Electronics,5,260.72,10,1173.24,974.12,199.12,UPI,Sunita
+ORD0912,10/06/2025,CUST006,Pooja,39,Female,Hyderabad,Telangana,Backpack,Accessories,4,708.6,5,2692.68,2240.5,452.18,Credit Card,Kiran
+ORD0913,03/01/2025,CUST229,Arjun,18,Male,Bengaluru,Karnataka,Phone,Electronics,8,564.88,0,4519.04,2990.03,1529.01,Net Banking,Ramesh
+ORD0914,20/05/2025,CUST170,Meera,33,Female,Mumbai,Maharashtra,Headphones,Electronics,5,404.61,15,1719.59,1454.66,264.93,Net Banking,Anil
+ORD0915,04/08/2025,CUST222,Priya,35,Female,Hyderabad,Telangana,Phone,Electronics,6,444.44,5,2533.31,1940.83,592.48,Cash,Deepa
+ORD0916,11/05/2025,CUST241,Sneha,64,Male,Mumbai,Maharashtra,Phone,Electronics,2,173.15,20,277.04,158.8,118.24,Net Banking,Ramesh
+ORD0917,06/02/2025,CUST042,Priya,57,Male,Pune,Maharashtra,Desk,Furniture,7,425.57,15,2532.14,2055.41,476.73,Cash,Ramesh
+ORD0918,26/02/2025,CUST166,Anaya,35,Male,Mumbai,Maharashtra,Backpack,Accessories,2,861.06,5,1636.01,1072.2,563.81,Credit Card,Anil
+ORD0919,27/01/2025,CUST173,Rohan,51,Female,Mumbai,Maharashtra,Laptop,Electronics,1,302.99,20,242.39,149.67,92.72,Net Banking,Kiran
+ORD0920,16/06/2025,CUST289,Vivaan,29,Male,Pune,Maharashtra,Chair,Furniture,5,624.44,0,3122.2,1816.93,1305.27,Net Banking,Kiran
+ORD0921,16/07/2025,CUST266,Vivaan,28,Male,Bengaluru,Karnataka,Notebook,Stationery,8,1240.89,0,9927.12,6621.93,3305.19,Credit Card,Mohan
+ORD0922,04/11/2025,CUST222,Priya,41,Female,Pune,Maharashtra,Backpack,Accessories,2,291.46,20,466.34,284.22,182.12,Cash,Mohan
+ORD0923,08/04/2025,CUST179,Vivaan,22,Female,Pune,Maharashtra,Desk,Furniture,4,1105.94,0,4423.76,3500.22,923.54,UPI,Deepa
+ORD0924,15/06/2025,CUST271,Pooja,55,Male,Chennai,Tamil Nadu,Laptop,Electronics,3,738.43,20,1772.23,1001,771.23,Credit Card,Kiran
+ORD0925,26/09/2025,CUST235,Nikhil,30,Male,Mumbai,Maharashtra,Desk,Furniture,4,391.12,15,1329.81,772.9,556.91,UPI,Sunita
+ORD0926,12/07/2025,CUST132,Varun,42,Male,Bengaluru,Karnataka,Headphones,Electronics,3,1359.42,0,4078.26,2733.05,1345.21,Credit Card,Kiran
+ORD0927,12/04/2025,CUST060,Anaya,51,Female,Mumbai,Maharashtra,Chair,Furniture,6,1139.51,5,6495.21,5198.98,1296.23,UPI,Mohan
+ORD0928,17/03/2025,CUST055,Sneha,44,Male,Mumbai,Maharashtra,Phone,Electronics,6,1457.68,5,8308.78,4613.97,3694.81,Debit Card,Deepa
+ORD0929,04/01/2025,CUST077,Ishaan,34,Female,Delhi,Delhi,Chair,Furniture,7,814.09,20,4558.9,2852.64,1706.26,UPI,Sunita
+ORD0930,03/10/2025,CUST252,Rahul,24,Male,Delhi,Delhi,Backpack,Accessories,3,1249.33,0,3747.99,2693.52,1054.47,Credit Card,Anil
+ORD0931,12/03/2025,CUST146,Vivaan,42,Female,Delhi,Delhi,Chair,Furniture,4,88.08,5,334.7,208.55,126.15,Net Banking,Ramesh
+ORD0932,23/12/2025,CUST040,Priya,55,Male,Delhi,Delhi,Pen,Stationery,7,44.17,0,309.19,253.89,55.3,Net Banking,Deepa
+ORD0933,17/06/2025,CUST261,Vivaan,21,Male,Hyderabad,Telangana,Laptop,Electronics,3,408.53,15,1041.75,591.65,450.1,Cash,Ramesh
+ORD0934,26/12/2025,CUST192,Arjun,64,Male,Delhi,Delhi,Headphones,Electronics,4,954.53,0,3818.12,3008.96,809.16,Net Banking,Deepa
+ORD0935,31/12/2025,CUST002,Ishaan,23,Female,Pune,Maharashtra,Backpack,Accessories,7,788.3,15,4690.38,2714.1,1976.28,Cash,Ramesh
+ORD0936,09/12/2025,CUST120,Nikhil,21,Female,Pune,Maharashtra,Chair,Furniture,5,760.99,15,3234.21,2250.32,983.89,UPI,Anil
+ORD0937,03/11/2025,CUST286,Pooja,35,Female,Bengaluru,Karnataka,Phone,Electronics,7,999.53,20,5597.37,4693.03,904.34,Cash,Ramesh
+ORD0938,30/10/2025,CUST062,Riya,20,Male,Chennai,Tamil Nadu,Backpack,Accessories,6,275.13,20,1320.62,806.62,514,UPI,Kiran
+ORD0939,23/08/2025,CUST052,Riya,49,Male,Mumbai,Maharashtra,Laptop,Electronics,1,879.03,20,703.22,593.08,110.14,Credit Card,Mohan
+ORD0940,29/06/2025,CUST265,Vivaan,45,Female,Hyderabad,Telangana,Pen,Stationery,4,1217.02,5,4624.68,3767.34,857.34,Net Banking,Sunita
+ORD0941,09/10/2025,CUST078,Aditya,51,Male,Mumbai,Maharashtra,Headphones,Electronics,2,933.14,5,1772.97,1026.53,746.44,Cash,Sunita
+ORD0942,30/03/2025,CUST178,Vivaan,60,Female,Hyderabad,Telangana,Backpack,Accessories,3,1363.92,20,3273.41,2181.43,1091.98,Net Banking,Sunita
+ORD0943,19/02/2025,CUST253,Neha,56,Male,Pune,Maharashtra,Headphones,Electronics,2,803.21,0,1606.42,1249.77,356.65,Debit Card,Deepa
+ORD0944,26/08/2025,CUST268,Nikhil,40,Female,Mumbai,Maharashtra,Phone,Electronics,5,956.39,20,3825.56,2285.31,1540.25,UPI,Anil
+ORD0945,03/01/2025,CUST207,Karan,49,Male,Pune,Maharashtra,Laptop,Electronics,1,792.56,5,752.93,526.91,226.02,UPI,Deepa
+ORD0946,21/04/2025,CUST022,Priya,64,Female,Pune,Maharashtra,Headphones,Electronics,3,1371.61,0,4114.83,2269.45,1845.38,Debit Card,Anil
+ORD0947,07/10/2025,CUST281,Diya,33,Female,Hyderabad,Telangana,Phone,Electronics,4,50.57,0,202.28,154.61,47.67,Net Banking,Deepa
+ORD0948,04/08/2025,CUST153,Aditya,32,Female,Delhi,Delhi,Pen,Stationery,3,1395.51,0,4186.53,3025.49,1161.04,UPI,Sunita
+ORD0949,29/03/2025,CUST196,Riya,33,Male,Bengaluru,Karnataka,Phone,Electronics,2,489.38,20,783.01,607.02,175.99,Debit Card,Sunita
+ORD0950,30/11/2025,CUST168,Aarav,63,Male,Delhi,Delhi,Pen,Stationery,2,404.73,5,768.99,620.76,148.23,UPI,Ramesh
+ORD0951,02/11/2025,CUST257,Riya,46,Female,Delhi,Delhi,Backpack,Accessories,6,1055.64,0,6333.84,4664.52,1669.32,Credit Card,Ramesh
+ORD0952,27/02/2025,CUST129,Vivaan,30,Male,Hyderabad,Telangana,Laptop,Electronics,5,575.62,5,2734.19,1820.64,913.55,Net Banking,Mohan
+ORD0953,11/11/2025,CUST276,Aarav,45,Male,Pune,Maharashtra,Desk,Furniture,7,754.56,0,5281.92,4121.2,1160.72,Cash,Mohan
+ORD0954,18/02/2025,CUST159,Karan,55,Female,Bengaluru,Karnataka,Laptop,Electronics,4,311.36,0,1245.44,793.94,451.5,UPI,Sunita
+ORD0955,10/03/2025,CUST114,Aditya,53,Male,Pune,Maharashtra,Pen,Stationery,4,769.64,5,2924.63,1943.37,981.26,Net Banking,Anil
+ORD0956,29/06/2025,CUST202,Kavya,29,Male,Bengaluru,Karnataka,Phone,Electronics,2,123.17,10,221.71,176.27,45.44,Credit Card,Anil
+ORD0957,16/05/2025,CUST279,Pooja,19,Female,Chennai,Tamil Nadu,Chair,Furniture,1,1071.61,5,1018.03,628.2,389.83,Debit Card,Sunita
+ORD0958,28/11/2025,CUST288,Karan,34,Male,Mumbai,Maharashtra,Phone,Electronics,3,164.03,5,467.49,323.61,143.88,Debit Card,Deepa
+ORD0959,11/02/2025,CUST083,Aditya,47,Female,Chennai,Tamil Nadu,Desk,Furniture,3,1255.01,10,3388.53,2010.72,1377.81,Net Banking,Sunita
+ORD0960,03/09/2025,CUST149,Arjun,43,Male,Mumbai,Maharashtra,Phone,Electronics,6,894.6,5,5099.22,3840.48,1258.74,Credit Card,Anil
+ORD0961,02/01/2025,CUST021,Pooja,41,Female,Bengaluru,Karnataka,Desk,Furniture,6,1310.96,0,7865.76,5237.82,2627.94,Cash,Anil
+ORD0962,22/04/2025,CUST254,Riya,30,Female,Pune,Maharashtra,Phone,Electronics,6,67.53,15,344.4,286.05,58.35,Net Banking,Sunita
+ORD0963,02/03/2025,CUST174,Diya,58,Male,Pune,Maharashtra,Desk,Furniture,3,202.03,10,545.48,461.47,84.01,Credit Card,Deepa
+ORD0964,20/04/2025,CUST065,Neha,61,Female,Hyderabad,Telangana,Laptop,Electronics,3,558.97,20,1341.53,1084.51,257.02,Cash,Mohan
+ORD0965,11/08/2025,CUST042,Rahul,21,Female,Pune,Maharashtra,Chair,Furniture,4,43.09,5,163.74,101.36,62.38,Net Banking,Kiran
+ORD0966,16/01/2025,CUST162,Diya,36,Female,Bengaluru,Karnataka,Desk,Furniture,7,1413.26,15,8408.9,6348.81,2060.09,Net Banking,Sunita
+ORD0967,01/07/2025,CUST082,Arjun,20,Female,Delhi,Delhi,Pen,Stationery,1,1473.5,15,1252.47,735.29,517.18,Cash,Ramesh
+ORD0968,06/03/2025,CUST009,Vivaan,36,Female,Delhi,Delhi,Notebook,Stationery,1,959.83,15,815.86,570.07,245.79,Net Banking,Mohan
+ORD0969,18/03/2025,CUST049,Ishaan,35,Male,Bengaluru,Karnataka,Notebook,Stationery,5,795.53,0,3977.65,2791.2,1186.45,Credit Card,Anil
+ORD0970,18/09/2025,CUST172,Riya,28,Male,Hyderabad,Telangana,Backpack,Accessories,5,419.14,20,1676.56,1346.64,329.92,UPI,Deepa
+ORD0971,03/10/2025,CUST298,Varun,23,Female,Mumbai,Maharashtra,Phone,Electronics,1,1468.02,5,1394.62,1043.02,351.6,Debit Card,Sunita
+ORD0972,17/03/2025,CUST265,Priya,42,Male,Bengaluru,Karnataka,Phone,Electronics,3,1341.86,20,3220.46,2040.85,1179.61,Debit Card,Sunita
+ORD0973,01/01/2025,CUST277,Meera,28,Female,Mumbai,Maharashtra,Headphones,Electronics,7,956.09,15,5688.74,4357.29,1331.45,Debit Card,Deepa
+ORD0974,07/04/2025,CUST198,Varun,47,Female,Chennai,Tamil Nadu,Backpack,Accessories,1,1190.41,5,1130.89,670.13,460.76,Cash,Mohan
+ORD0975,27/02/2025,CUST284,Diya,54,Male,Chennai,Tamil Nadu,Desk,Furniture,7,439.68,5,2923.87,2052.65,871.22,Cash,Sunita
+ORD0976,31/07/2025,CUST034,Anaya,22,Male,Bengaluru,Karnataka,Desk,Furniture,1,1437.44,5,1365.57,920,445.57,Cash,Sunita
+ORD0977,11/04/2025,CUST208,Meera,55,Female,Pune,Maharashtra,Backpack,Accessories,7,490.97,20,2749.43,1673.34,1076.09,Cash,Deepa
+ORD0978,01/06/2025,CUST237,Priya,60,Female,Bengaluru,Karnataka,Pen,Stationery,2,23.97,10,43.15,24.2,18.95,Debit Card,Ramesh
+ORD0979,17/07/2025,CUST281,Rahul,45,Female,Delhi,Delhi,Backpack,Accessories,4,1001.59,10,3605.72,2759.18,846.54,Debit Card,Deepa
+ORD0980,25/07/2025,CUST145,Ishaan,40,Female,Mumbai,Maharashtra,Desk,Furniture,5,616.38,0,3081.9,2339.14,742.76,Net Banking,Mohan
+ORD0981,15/01/2025,CUST062,Anaya,53,Male,Chennai,Tamil Nadu,Laptop,Electronics,2,710.43,20,1136.69,747.52,389.17,Debit Card,Anil
+ORD0982,23/07/2025,CUST126,Priya,47,Male,Bengaluru,Karnataka,Pen,Stationery,2,509.23,15,865.69,692.73,172.96,Net Banking,Mohan
+ORD0983,29/12/2025,CUST180,Aditya,63,Female,Mumbai,Maharashtra,Phone,Electronics,2,84.81,15,144.18,111.27,32.91,Net Banking,Mohan
+ORD0984,02/11/2025,CUST085,Pooja,29,Female,Delhi,Delhi,Notebook,Stationery,3,1192.91,20,2862.98,2342.05,520.93,Credit Card,Kiran
+ORD0985,04/10/2025,CUST284,Pooja,22,Female,Pune,Maharashtra,Pen,Stationery,8,1037.37,10,7469.06,4565.68,2903.38,UPI,Kiran
+ORD0986,28/08/2025,CUST298,Aditya,25,Male,Bengaluru,Karnataka,Laptop,Electronics,3,759.94,0,2279.82,1408.96,870.86,UPI,Sunita
+ORD0987,29/03/2025,CUST056,Diya,33,Male,Hyderabad,Telangana,Laptop,Electronics,1,1365.34,20,1092.27,621.84,470.43,Net Banking,Sunita
+ORD0988,18/07/2025,CUST174,Aarav,50,Female,Bengaluru,Karnataka,Backpack,Accessories,6,182.49,10,985.45,631.08,354.37,Net Banking,Mohan
+ORD0989,29/09/2025,CUST210,Riya,55,Male,Bengaluru,Karnataka,Notebook,Stationery,4,395.2,10,1422.72,784.76,637.96,UPI,Ramesh
+ORD0990,05/06/2025,CUST026,Vivaan,43,Female,Hyderabad,Telangana,Desk,Furniture,7,1437.62,10,9057.01,6436.66,2620.35,Credit Card,Deepa
+ORD0991,20/01/2025,CUST122,Diya,64,Male,Bengaluru,Karnataka,Headphones,Electronics,2,820.84,0,1641.68,1145.08,496.6,Cash,Deepa
+ORD0992,01/05/2025,CUST189,Priya,60,Female,Pune,Maharashtra,Desk,Furniture,2,1261.14,0,2522.28,2082.12,440.16,Debit Card,Anil
+ORD0993,07/03/2025,CUST214,Meera,59,Male,Pune,Maharashtra,Desk,Furniture,8,1479.23,5,11242.15,7846.46,3395.69,Cash,Deepa
+ORD0994,06/07/2025,CUST138,Arjun,44,Female,Delhi,Delhi,Phone,Electronics,7,236.62,0,1656.34,1060.16,596.18,Net Banking,Ramesh
+ORD0995,09/07/2025,CUST051,Nikhil,23,Female,Pune,Maharashtra,Phone,Electronics,2,1374.92,5,2612.35,1524.45,1087.9,Credit Card,Sunita
+ORD0996,17/01/2025,CUST265,Ishaan,36,Female,Mumbai,Maharashtra,Phone,Electronics,1,795.32,15,676.02,524.7,151.32,Cash,Deepa
+ORD0997,01/02/2025,CUST133,Riya,47,Female,Delhi,Delhi,Headphones,Electronics,6,956.12,0,5736.72,3447.18,2289.54,Credit Card,Kiran
+ORD0998,30/07/2025,CUST080,Ishaan,25,Female,Hyderabad,Telangana,Phone,Electronics,7,26.58,5,176.76,146.3,30.46,UPI,Deepa
+ORD0999,28/11/2025,CUST124,Kavya,34,Male,Delhi,Delhi,Chair,Furniture,3,101.47,20,243.53,135.71,107.82,UPI,Anil
+ORD1000,10/04/2025,CUST102,Vivaan,47,Female,Delhi,Delhi,Backpack,Accessories,2,327.92,20,524.67,396.26,128.41,Credit Card,Deepa
